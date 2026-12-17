@@ -1,5 +1,7 @@
 # AI coding-agent files in open source, 2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25331302.svg)](https://doi.org/10.5281/zenodo.25331302)
+
 Which of the 1,000 most-starred open-source projects ship instructions for AI coding agents (`AGENTS.md`, `CLAUDE.md`,
 Copilot instructions, Cursor rules and others), and **when each project added them**, taken from the git history of
 every repository. Every date links to the commit that introduced the file.
