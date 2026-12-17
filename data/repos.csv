@@ -1,0 +1,1001 @@
+rank_by_stars,project,repository,github_stars,kind,has_root_agent_file,first_root_agent_file_date,agents_md_added,claude_added,copilot_added,cursor_added,gemini_added,codex_added,windsurf_added,cline_added,junie_added,kiro_added,mcp_config_added,claude_md_is_symlink,agent_files_in_subfolders_only,funding_platforms,qmetrics_page
+1,REA,https://github.com/morluto/rea,498539,app,yes,2026-07-11,2026-07-11,,,,,,,,,,,,,,https://qmetrics.net/rea
+2,OpenClaw,https://github.com/openclaw/openclaw,396130,app,yes,2025-11-25,2025-11-25,2026-07-22,2026-02-08,,,,,,,,,,,,https://qmetrics.net/openclaw
+3,Superpowers,https://github.com/obra/superpowers,337390,framework,yes,2026-03-10,2026-03-31,,,,2026-03-10,,,,,,,,,github,https://qmetrics.net/superpowers
+4,ECC,https://github.com/affaan-m/ECC,322493,library,yes,2026-02-11,2026-02-25,2026-02-19,2026-05-13,2026-02-11,2026-03-31,2026-02-25,,,,2026-03-20,2026-03-29,,,custom; github,https://qmetrics.net/ecc
+5,Hermes Agent,https://github.com/NousResearch/hermes-agent,271728,app,yes,2026-02-03,2026-02-03,,,,,,,,,,,,,,https://qmetrics.net/hermes-agent
+6,Linux,https://github.com/torvalds/linux,257865,framework,yes,2026-10-14,2026-10-14,,,,,,,,,,,,,,https://qmetrics.net/linux
+7,React,https://github.com/react/react,252571,library,yes,2026-01-24,,2026-01-24,,,,,,,,,,,,,https://qmetrics.net/react
+8,OpenCode,https://github.com/anomalyco/opencode,232885,app,yes,2025-07-15,2025-07-15,,,,,,,,,,,,Claude Code,,https://qmetrics.net/opencode
+9,Firecrawl,https://github.com/firecrawl/firecrawl,220105,service,yes,2025-08-06,2026-06-13,2025-08-06,,,,,,,,,,,,,https://qmetrics.net/firecrawl
+10,yt-dlp,https://github.com/yt-dlp/yt-dlp,215295,app,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/yt-dlp
+11,n8n,https://github.com/n8n-io/n8n,214067,service,yes,2025-08-14,2025-11-25,2025-08-14,,,,,,,,,,,,,https://qmetrics.net/n8n
+12,Ponytail,https://github.com/DietrichGebert/ponytail,212161,app,yes,2026-06-12,2026-06-12,,2026-06-12,2026-06-12,,,2026-06-12,2026-06-12,,2026-06-12,,,,github,https://qmetrics.net/ponytail
+13,MarkItDown,https://github.com/microsoft/markitdown,201607,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/markitdown
+14,TensorFlow,https://github.com/tensorflow/tensorflow,201318,framework,yes,2026-05-29,,,,,2026-05-29,,,,,,,,,,https://qmetrics.net/tensorflow
+15,Visual Studio Code,https://github.com/microsoft/vscode,195572,app,yes,2024-11-28,2025-12-01,,2024-11-28,,,,,,,,2026-09-18,,,,https://qmetrics.net/vscode
+16,Oh My Zsh,https://github.com/ohmyzsh/ohmyzsh,191177,framework,yes,2026-12-03,2026-12-03,,,,,,,,,,,,,open_collective,https://qmetrics.net/ohmyzsh
+17,Ollama,https://github.com/ollama/ollama,190136,service,yes,2026-06-07,2026-06-07,2026-06-07,,,,,,,,,,,,,https://qmetrics.net/ollama
+18,Flutter,https://github.com/flutter/flutter,181606,framework,yes,2025-07-28,,2026-04-01,,,2025-07-28,,,,,,,,AGENTS.md,,https://qmetrics.net/flutter
+19,Orca,https://github.com/stablyai/orca,180218,app,yes,2026-03-17,2026-03-23,2026-03-17,,,,,,,,,2026-10-25,,,,https://qmetrics.net/orca
+20,Bootstrap,https://github.com/twbs/bootstrap,175190,library,yes,2026-06-28,2026-06-28,,,,,,,,,,,,,,https://qmetrics.net/bootstrap
+21,Transformers,https://github.com/huggingface/transformers,169799,library,yes,2025-06-10,2025-06-10,2026-02-24,,,2026-11-26,,,,,,,,,,https://qmetrics.net/transformers
+22,Stable Diffusion web UI,https://github.com/AUTOMATIC1111/stable-diffusion-webui,165437,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/stable-diffusion-web-ui
+23,Clash Verge Rev,https://github.com/clash-verge-rev/clash-verge-rev,164241,app,yes,2026-09-08,2026-09-08,2026-09-08,2026-11-29,,2026-09-08,,,,,,,,,github,https://qmetrics.net/clash-verge-rev
+24,UI UX Pro Max,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill,163395,app,yes,2025-11-30,2026-11-24,2025-11-30,2026-11-24,,,,,,,,,,,,https://qmetrics.net/ui-ux-pro-max
+25,CC Switch,https://github.com/farion1231/cc-switch,160999,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/cc-switch
+26,Graphify,https://github.com/Graphify-Labs/graphify,160650,library,yes,2026-04-14,2026-04-14,,,,2026-11-11,,,,,,,,,github,https://qmetrics.net/graphify
+27,scrcpy,https://github.com/Genymobile/scrcpy,157383,app,no,,,,,,,,,,,,,,,custom; github; liberapay,https://qmetrics.net/scrcpy
+28,Langflow,https://github.com/langflow-ai/langflow,157254,service,yes,2025-04-22,2026-02-27,2026-02-27,,2025-04-22,,,,,,,,,,,https://qmetrics.net/langflow
+29,Spec Kit,https://github.com/github/spec-kit,155448,app,yes,2025-09-20,2025-09-20,,,,,,,,,,,,,,https://qmetrics.net/spec-kit
+30,ComfyUI,https://github.com/Comfy-Org/ComfyUI,151206,app,yes,2026-06-30,2026-06-30,,,,,,,,,,,,,,https://qmetrics.net/comfyui
+31,LangChain,https://github.com/langchain-ai/langchain,150755,framework,yes,2025-09-24,2025-09-24,,,,,,,,,,2025-10-22,,,,https://qmetrics.net/langchain
+32,MoneyPrinterTurbo,https://github.com/harry0703/MoneyPrinterTurbo,149075,service,yes,2026-12-11,2026-12-11,,,,,,,,,,,,,,https://qmetrics.net/moneyprinterturbo
+33,Next.js,https://github.com/vercel/next.js,144020,framework,yes,2026-01-05,2026-01-05,2026-01-05,,2026-01-23,,2026-10-27,,,,,,,,,https://qmetrics.net/next-js
+34,PowerToys,https://github.com/microsoft/PowerToys,142210,app,yes,2025-09-09,2026-01-08,2026-02-04,2025-09-09,,,,,,,,,,,,https://qmetrics.net/powertoys
+35,youtube-dl,https://github.com/ytdl-org/youtube-dl,141762,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/youtube-dl
+36,llama.cpp,https://github.com/ggml-org/llama.cpp,139154,app,yes,2025-12-21,2025-12-21,,,,2025-12-29,,,,,,,,,,https://qmetrics.net/llama-cpp
+37,Codex,https://github.com/openai/codex,138311,app,no,,,,,,,,,,,,,,AGENTS.md,,https://qmetrics.net/codex
+38,Excalidraw,https://github.com/excalidraw/excalidraw,137379,service,yes,2025-05-25,2026-08-26,2025-05-25,2025-05-25,,,,,,,,,,,open_collective,https://qmetrics.net/excalidraw
+39,RustDesk,https://github.com/rustdesk/rustdesk,135183,app,yes,2026-04-09,2026-04-09,,,,2026-04-09,,,,,,,,,github; ko_fi,https://qmetrics.net/rustdesk
+40,Taste Skill,https://github.com/Leonxlnx/taste-skill,129005,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/taste-skill
+41,Kubernetes,https://github.com/kubernetes/kubernetes,128895,service,yes,2026-05-09,2026-05-09,,,,,,,,,,,,,,https://qmetrics.net/kubernetes
+42,VoiceStudio,https://github.com/debpalash/VoiceStudio,127135,app,yes,2026-05-17,2026-07-20,2026-05-17,,,,,,,,,,,,github; ko_fi,https://qmetrics.net/voicestudio
+43,React Native,https://github.com/react/react-native,127114,framework,yes,2026-08-13,2026-08-13,,,,,,,,,,,,,,https://qmetrics.net/react-native
+44,pi,https://github.com/earendil-works/pi,127015,app,yes,2025-11-14,2025-11-14,,,,,,,,,,,,,,https://qmetrics.net/pi
+45,Caveman,https://github.com/JuliusBrussee/caveman,126595,app,yes,2026-04-11,2026-04-11,2026-04-11,,,2026-04-11,2026-04-11,,,,,,,,github,https://qmetrics.net/caveman
+46,TradingAgents,https://github.com/TauricResearch/TradingAgents,126279,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/tradingagents
+47,Impeccable,https://github.com/pbakaus/impeccable,126197,library,yes,2025-11-16,2025-11-16,2026-01-08,2026-07-30,,2026-03-21,2026-03-21,,,,2026-03-21,,,,,https://qmetrics.net/impeccable
+48,Agent Skills,https://github.com/addyosmani/agent-skills,124606,framework,yes,2026-02-15,2026-02-15,2026-02-15,,,2026-04-24,,,,,,,,,,https://qmetrics.net/agent-skills
+49,Electron,https://github.com/electron/electron,124340,framework,yes,2025-12-19,,2025-12-19,2026-02-17,,,,,,,,,,,,https://qmetrics.net/electron
+50,Node.js,https://github.com/nodejs/node,123665,framework,yes,2026-08-25,2026-08-25,,,,,,,,,,,,Gemini CLI,,https://qmetrics.net/node-js
+51,Browser Use,https://github.com/browser-use/browser-use,123405,library,yes,2025-05-25,2025-11-05,2025-05-25,,,,,,,,,,,,,https://qmetrics.net/browser-use
+52,Claude-Mem,https://github.com/thedotmack/claude-mem,122826,library,yes,2025-10-21,2026-11-06,2025-10-21,,,,,,,,,,,,github,https://qmetrics.net/claude-mem
+53,Sherlock Project,https://github.com/sherlock-project/sherlock,122788,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/sherlock
+54,v2rayN,https://github.com/2dust/v2rayN,122741,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/v2rayn
+55,Rust,https://github.com/rust-lang/rust,122635,framework,yes,2026-08-12,2026-08-12,,,,,,,,,,,,Claude Code,custom; github,https://qmetrics.net/rust
+56,Godot,https://github.com/godotengine/godot,122083,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/godot
+57,Paperclip,https://github.com/paperclipai/paperclip,121631,service,yes,2026-02-17,2026-02-17,2026-02-18,,,,2026-08-29,,,,,,,,,https://qmetrics.net/paperclip
+58,Immich,https://github.com/immich-app/immich,121370,service,yes,2026-10-29,2026-10-29,,,,,,,,,,,,,,https://qmetrics.net/immich
+59,three.js,https://github.com/mrdoob/three.js,121095,library,yes,2026-12-02,2026-12-02,,,,,,,,,,,,,github,https://qmetrics.net/three-js
+60,Agent Reach,https://github.com/Panniantong/Agent-Reach,120093,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/agent-reach
+61,Supabase,https://github.com/supabase/supabase,115945,service,yes,2026-03-18,2026-09-03,2026-09-03,2026-03-18,,,,,,,,2026-03-11,,,github,https://qmetrics.net/supabase
+62,Whisper,https://github.com/openai/whisper,114672,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/whisper
+63,Tauri,https://github.com/tauri-apps/tauri,113597,framework,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/tauri
+64,OpenDesign,https://github.com/nexu-io/open-design,112161,app,yes,2026-04-30,2026-04-30,2026-04-30,,,,,,,,,,,,,https://qmetrics.net/open-design
+65,TypeScript,https://github.com/microsoft/TypeScript,112048,framework,yes,2026-03-26,2026-03-26,,2026-08-20,,,,,,,,,,,,https://qmetrics.net/typescript
+66,frp,https://github.com/fatedier/frp,111210,service,yes,2026-03-11,2026-03-11,2026-03-11,,,,,,,,,,yes,,custom; github,https://qmetrics.net/frp
+67,Gemini CLI,https://github.com/google-gemini/gemini-cli,109954,app,yes,2025-05-15,,,,,2025-05-15,,,,,,,,,,https://qmetrics.net/gemini-cli
+68,Archify,https://github.com/tt-a1i/archify,109733,library,yes,2026-08-31,2026-08-31,2026-08-31,,,,,,,,,,,,,https://qmetrics.net/archify
+69,axios,https://github.com/axios/axios,109387,library,yes,2025-11-06,2026-05-02,,2025-11-06,,,,,,,,,,,github; open_collective,https://qmetrics.net/axios
+70,Scrapling,https://github.com/D4Vinci/Scrapling,109327,framework,no,,,,,,,,,,,,,,,buy_me_a_coffee; github; ko_fi,https://qmetrics.net/scrapling
+71,Deno,https://github.com/denoland/deno,109122,framework,yes,2025-11-06,,2025-11-06,2026-03-05,,,,,,,,,,,,https://qmetrics.net/deno
+72,RuView,https://github.com/ruvnet/RuView,107316,service,yes,2026-01-13,2026-07-29,2026-01-13,,,,,,,,,2026-01-13,,,,https://qmetrics.net/ruview
+73,PyTorch,https://github.com/pytorch/pytorch,105978,library,yes,2025-06-10,2025-06-10,2025-09-05,2025-11-04,,,,,,,,,,,,https://qmetrics.net/pytorch
+74,Terminal,https://github.com/microsoft/terminal,105654,app,yes,2026-09-11,2026-09-11,,,,,,,,,,,,,,https://qmetrics.net/terminal
+75,FastAPI,https://github.com/fastapi/fastapi,105369,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/fastapi
+76,Neovim,https://github.com/neovim/neovim,104350,app,yes,2026-03-13,2026-03-13,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/neovim
+77,LocalSend,https://github.com/localsend/localsend,103741,app,yes,2026-07-25,2026-07-25,2026-07-27,,,,,,,,,,,,github,https://qmetrics.net/localsend
+78,Ghidra,https://github.com/NationalSecurityAgency/ghidra,102984,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/ghidra
+79,Playwright,https://github.com/microsoft/playwright,102452,framework,yes,2026-02-01,2026-10-06,2026-02-01,2026-03-17,,,,,,,,,,,,https://qmetrics.net/playwright
+80,HyperFrames,https://github.com/heygen-com/hyperframes,102139,app,yes,2026-03-27,2026-04-15,2026-03-27,,,,,,,,,,,,,https://qmetrics.net/hyperframes
+81,Angular,https://github.com/angular/angular,101554,framework,yes,2025-07-09,2026-02-02,,,,2025-07-09,,,,,,,,,,https://qmetrics.net/angular
+82,Ant Design,https://github.com/ant-design/ant-design,100575,library,yes,2025-09-09,2025-09-09,2026-03-09,2025-10-17,,,,,,,,,yes,,buy_me_a_coffee; github; issuehunt; ko_fi; open_collective,https://qmetrics.net/ant-design
+83,OpenCut,https://github.com/OpenCut-app/OpenCut,100411,app,yes,2025-07-24,,,2025-07-24,,,,,,,,,,,,https://qmetrics.net/opencut
+84,Deep-Live-Cam,https://github.com/hacksider/Deep-Live-Cam,99515,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/deep-live-cam
+85,Material UI,https://github.com/mui/material-ui,99484,library,yes,2026-01-21,2026-01-21,2026-01-21,,,,,,,,,,,,open_collective; tidelift,https://qmetrics.net/material-ui
+86,T3 Code,https://github.com/pingdotgg/t3code,99469,app,yes,2026-02-09,2026-02-09,2026-02-09,,2026-07-07,,,,,,,,,,,https://qmetrics.net/t3-code
+87,Tailwind CSS,https://github.com/tailwindlabs/tailwindcss,99156,framework,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/tailwindcss
+88,vLLM,https://github.com/vllm-project/vllm,98819,service,yes,2026-03-12,2026-03-12,2026-03-12,,,,,,,,,,,,github; open_collective,https://qmetrics.net/vllm
+89,Stirling PDF,https://github.com/Stirling-Tools/Stirling-PDF,98773,service,yes,2025-05-20,2025-05-20,2025-06-09,,,,,,,,,,yes,,,https://qmetrics.net/stirling-pdf
+90,Manim,https://github.com/3b1b/manim,97714,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/manim
+91,Zed,https://github.com/zed-industries/zed,96768,app,yes,2026-01-19,2026-01-19,,,,,,,,,,,,,github,https://qmetrics.net/zed
+92,Understand Anything,https://github.com/KnowifyLab/Understand-Anything,96344,library,yes,2026-03-14,,2026-03-14,,,,,,,,,,,,github,https://qmetrics.net/understand-anything
+93,nvm,https://github.com/nvm-sh/nvm,96327,app,yes,2025-09-11,2025-09-11,,,,,,,,,,,,,github; tidelift,https://qmetrics.net/nvm
+94,Puppeteer,https://github.com/puppeteer/puppeteer,95963,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/puppeteer
+95,Uptime Kuma,https://github.com/louislam/uptime-kuma,95520,service,yes,2025-10-30,2026-03-26,2026-06-10,2025-10-30,,,,,,,,,,,github; open_collective,https://qmetrics.net/uptime-kuma
+96,RAGFlow,https://github.com/infiniflow/ragflow,95508,service,yes,2025-12-09,2025-12-09,,2025-12-09,,,,,,,,,,,,https://qmetrics.net/ragflow
+97,OpenHands,https://github.com/OpenHands/OpenHands,95503,service,yes,2026-01-13,2026-01-13,,,,,,,,,,,,,,https://qmetrics.net/openhands
+98,PaddleOCR,https://github.com/PaddlePaddle/PaddleOCR,94378,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/paddleocr
+99,World Monitor,https://github.com/koala73/worldmonitor,94280,service,yes,2026-03-14,2026-03-14,,,,,,,,,,,,,,https://qmetrics.net/worldmonitor
+100,uv,https://github.com/astral-sh/uv,93274,app,yes,2026-04-07,2026-04-07,,,,,2026-06-09,,,,,,,,,https://qmetrics.net/uv
+101,Home Assistant,https://github.com/home-assistant/core,92848,service,yes,2025-09-15,2025-10-05,2025-09-15,,,2026-02-17,,,,,,,,,custom,https://qmetrics.net/home-assistant
+102,Bitcoin,https://github.com/bitcoin/bitcoin,92418,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/bitcoin
+103,OpenCV,https://github.com/opencv/opencv,92033,library,yes,2026-11-18,2026-11-18,,,,,,,,,,,,,github,https://qmetrics.net/opencv
+104,Storybook,https://github.com/storybookjs/storybook,91942,framework,yes,2025-06-06,2026-03-13,2026-03-13,,2025-06-06,,2026-06-15,,,,,2025-05-28,,,open_collective,https://qmetrics.net/storybook
+105,Syncthing,https://github.com/syncthing/syncthing,91684,app,no,,,,,,,,,,,,,,,custom; github,https://qmetrics.net/syncthing
+106,Mermaid,https://github.com/mermaid-js/mermaid,91443,library,yes,2026-11-12,2026-11-12,2026-11-12,,,,,,,,,,,,,https://qmetrics.net/mermaid
+107,Django,https://github.com/django/django,91317,framework,yes,2026-03-12,,,2026-03-12,,,,,,,,,,,custom; github,https://qmetrics.net/django
+108,Hugo,https://github.com/gohugoio/hugo,90715,framework,yes,2026-01-25,2026-01-25,,,,,,,,,,,,,,https://qmetrics.net/hugo
+109,Svelte,https://github.com/sveltejs/svelte,90227,framework,yes,2026-04-02,2026-04-02,,,,,,,,,,,,,open_collective,https://qmetrics.net/svelte
+110,RTK,https://github.com/rtk-ai/rtk,89802,app,yes,2026-01-28,,2026-01-28,2026-03-18,,,,,,,,,,,,https://qmetrics.net/rtk
+111,Gin,https://github.com/gin-gonic/gin,89773,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/gin
+112,NextChat,https://github.com/ChatGPTNextWeb/NextChat,88974,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/nextchat
+113,Crawl4AI,https://github.com/unclecode/crawl4ai,88955,library,yes,2025-06-03,,2025-06-03,,,,,,,,,,,,github,https://qmetrics.net/crawl4ai
+114,career-ops,https://github.com/career-ops-hq/career-ops,88304,app,yes,2026-04-04,2026-04-08,2026-04-04,2026-09-03,,2026-04-19,,,,,,,,,open_collective,https://qmetrics.net/career-ops
+115,MiroFish,https://github.com/666ghj/MiroFish,88187,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/mirofish
+116,DeerFlow,https://github.com/bytedance/deer-flow,86420,framework,yes,2025-11-17,2026-06-25,2026-06-25,2025-11-17,,,,,,,,,,,,https://qmetrics.net/deer-flow
+117,mall,https://github.com/macrozheng/mall,85111,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/mall
+118,fzf,https://github.com/junegunn/fzf,84961,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/fzf
+119,Vite,https://github.com/vitejs/vite,84553,framework,yes,2025-07-20,,,2025-07-20,,,,,,,,,,,,https://qmetrics.net/vite
+120,lazygit,https://github.com/jesseduffield/lazygit,84490,app,yes,2026-05-04,2026-05-04,2026-05-09,,,,,,,,,,,,custom; github,https://qmetrics.net/lazygit
+121,PPT Master,https://github.com/hugohe3/ppt-master,84428,app,yes,2025-12-11,2025-12-11,2025-12-11,,,,,,,,,,,,,https://qmetrics.net/ppt-master
+122,PhotoCraft,https://github.com/storytold/photocraft,84405,app,yes,2026-09-30,2026-09-30,2026-11-20,,,,,,,,,,,,,https://qmetrics.net/photocraft
+123,Last30days Skill,https://github.com/mvanhorn/last30days-skill,84171,library,yes,2026-03-08,2026-04-25,2026-03-08,2026-06-17,,,,,,,,,,,,https://qmetrics.net/last30days-skill
+124,Unsloth,https://github.com/unslothai/unsloth,83877,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/unsloth
+125,AFFiNE,https://github.com/toeverything/AFFiNE,82884,app,no,,,,,,,,,,,,,,AGENTS.md; Claude Code,github,https://qmetrics.net/affine
+126,hackingtool,https://github.com/Z4nzu/hackingtool,82666,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/hackingtool
+127,Headroom,https://github.com/headroomlabs-ai/headroom,82041,library,yes,2026-06-12,2026-06-22,,2026-06-12,,,,,,,,,,,,https://qmetrics.net/headroom
+128,Spring Boot,https://github.com/spring-projects/spring-boot,81907,framework,yes,2026-12-07,2026-12-07,,,,,,,,,,,,,,https://qmetrics.net/spring-boot
+129,Netdata,https://github.com/netdata/netdata,81894,service,yes,2025-06-18,2026-04-27,2025-06-18,,,2026-04-27,,,,,,,yes,,,https://qmetrics.net/netdata
+130,Ventoy,https://github.com/ventoy/Ventoy,81873,app,no,,,,,,,,,,,,,,,custom; liberapay; open_collective,https://qmetrics.net/ventoy
+131,Hoppscotch,https://github.com/hoppscotch/hoppscotch,81104,app,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/hoppscotch
+132,OBS Studio,https://github.com/obsproject/obs-studio,80903,app,no,,,,,,,,,,,,,,,open_collective; patreon,https://qmetrics.net/obs-studio
+133,AppFlowy,https://github.com/AppFlowy-IO/AppFlowy,80391,service,no,,,,,,,,,,,,,,,ko_fi,https://qmetrics.net/appflowy
+134,humanizer,https://github.com/blader/humanizer,80390,library,yes,2026-05-27,2026-05-27,,,,,,,,,,,,,,https://qmetrics.net/humanizer
+135,Strix,https://github.com/usestrix/strix,80322,app,yes,2026-08-06,2026-08-06,,,,,,,,,,,,,,https://qmetrics.net/strix
+136,Caddy,https://github.com/caddyserver/caddy,80166,service,yes,2026-04-17,2026-04-17,,,,,,,,,,,,,github,https://qmetrics.net/caddy
+137,code-server,https://github.com/coder/code-server,80081,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/code-server
+138,Elasticsearch,https://github.com/elastic/elasticsearch,79489,service,yes,2026-02-16,2026-02-16,2026-04-06,,,,,,,,,,,,,https://qmetrics.net/elasticsearch
+139,Grafana,https://github.com/grafana/grafana,78532,service,yes,2025-10-01,2025-10-01,2026-03-17,,,,,,,,,,,,,https://qmetrics.net/grafana
+140,Mole,https://github.com/tw93/Mole,78063,app,yes,2026-01-05,2026-01-05,2026-03-13,,2026-05-10,,,,,,,,,,custom; github,https://qmetrics.net/mole
+141,Tesseract OCR,https://github.com/tesseract-ocr/tesseract,77913,library,yes,2026-02-21,,,2026-02-21,,,,,,,,,,,,https://qmetrics.net/tesseract
+142,TensorFlow Model Garden,https://github.com/tensorflow/models,77625,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/tensorflow-model-garden
+143,ImGui,https://github.com/ocornut/imgui,77470,library,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/imgui
+144,GPT4All,https://github.com/nomic-ai/gpt4all,77325,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/gpt4all
+145,Daily Stock Analysis,https://github.com/ZhuLinsen/daily_stock_analysis,77300,service,yes,2026-02-07,2026-02-07,2026-03-17,2026-03-17,,,,,,,,,yes,,github,https://qmetrics.net/daily-stock-analysis
+146,NestJS,https://github.com/nestjs/nest,77187,framework,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/nest
+147,OpenSpec,https://github.com/Fission-AI/OpenSpec,77021,app,yes,2025-09-05,2025-09-05,,,,,,,,,,,,,,https://qmetrics.net/openspec
+148,LlamaFactory,https://github.com/hiyouga/LlamaFactory,76550,framework,yes,2025-12-26,,2026-04-30,2025-12-26,,,,,,,,,yes,,,https://qmetrics.net/llamafactory
+149,OpenBB,https://github.com/openbq-org/OpenBB,76342,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/openbb
+150,Apache Superset,https://github.com/apache/superset,75913,service,yes,2025-07-22,2025-09-27,2025-07-22,2025-07-22,2025-07-22,2025-07-22,,,,,,,yes,,,https://qmetrics.net/apache-superset
+151,AI Job Search,https://github.com/ai-job-search-dev/ai-job-search,75872,framework,yes,2026-03-23,2026-07-15,2026-03-23,,,,,,,,,,,,github; ko_fi,https://qmetrics.net/ai-job-search
+152,Tabby,https://github.com/Eugeny/tabby,75842,app,no,,,,,,,,,,,,,,,github; ko_fi; open_collective,https://qmetrics.net/tabby
+153,JSON Server,https://github.com/typicode/json-server,75752,service,no,,,,,,,,,,,,,,,github,https://qmetrics.net/json-server
+154,Anime.js,https://github.com/juliangarnier/anime,75721,library,no,,,,,,,,,,,,,,,custom; github,https://qmetrics.net/anime
+155,Flask,https://github.com/pallets/flask,74618,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/flask
+156,Strapi,https://github.com/strapi/strapi,73626,service,yes,2026-04-23,2026-04-23,2026-06-10,,,,,,,,,,,,open_collective,https://qmetrics.net/strapi
+157,act,https://github.com/nektos/act,72925,app,yes,2026-10-28,2026-10-28,,,,,,,,,,,,,github,https://qmetrics.net/act
+158,reveal.js,https://github.com/hakimel/reveal.js,72759,library,no,,,,,,,,,,,,,,AGENTS.md,github,https://qmetrics.net/reveal-js
+159,Hindsight,https://github.com/hindsightai/hindsight,72621,service,yes,2025-10-30,2025-12-10,2025-10-30,,,,,,,,,,,,,https://qmetrics.net/hindsight
+160,Vaultwarden,https://github.com/dani-garcia/vaultwarden,72555,service,no,,,,,,,,,,,,,,,custom; github; liberapay,https://qmetrics.net/vaultwarden
+161,Moby,https://github.com/moby/moby,72379,framework,yes,2026-05-07,2026-05-26,2026-05-26,2026-05-07,,,,,,,,,yes,,,https://qmetrics.net/moby
+162,Cline,https://github.com/cline/cline,72227,app,yes,2025-02-27,2026-07-24,2025-12-05,2026-03-08,,,2026-02-11,,2025-02-27,,,,,,,https://qmetrics.net/cline
+163,Protocol Buffers,https://github.com/protocolbuffers/protobuf,72226,library,yes,2026-11-09,2026-11-09,,,,,,,,,,,,,,https://qmetrics.net/protocol-buffers
+164,Docling,https://github.com/docling-project/docling,71933,library,yes,2026-05-08,2026-05-08,2026-05-15,,,,2026-05-15,,,,,,,,,https://qmetrics.net/docling
+165,GPT Academic,https://github.com/binary-husky/gpt_academic,71778,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/gpt-academic
+166,Ansible,https://github.com/ansible/ansible,71715,app,yes,2025-11-06,2025-11-06,2025-11-06,,,,,,,,,,,,,https://qmetrics.net/ansible
+167,MetaGPT,https://github.com/FoundationAgents/MetaGPT,71636,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/metagpt
+168,Ladybird,https://github.com/LadybirdBrowser/ladybird,71627,app,no,,,,,,,,,,,,,,,custom; open_collective,https://qmetrics.net/ladybird
+169,ripgrep,https://github.com/BurntSushi/ripgrep,71031,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/ripgrep
+170,Swift,https://github.com/swiftlang/swift,70702,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/swift
+171,Mem0,https://github.com/mem0ai/mem0,70443,service,yes,2026-04-06,2026-04-06,2026-04-06,,,,,,,,,,yes,,,https://qmetrics.net/mem0
+172,uBlock,https://github.com/gorhill/uBlock,70219,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/ublock
+173,Express.js,https://github.com/expressjs/express,69706,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/express
+174,FFmpeg,https://github.com/FFmpeg/FFmpeg,69411,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/ffmpeg
+175,FlClash,https://github.com/concord-net/FlClash,69202,app,yes,2026-05-29,2026-05-29,2026-05-29,,,2026-07-11,2026-08-14,,,,,2026-07-11,,,,https://qmetrics.net/flclash
+176,AnythingLLM,https://github.com/Mintplex-Labs/anything-llm,69200,service,no,,,,,,,,,,,,,,,github,https://qmetrics.net/anythingllm
+177,Open Interpreter,https://github.com/openinterpreter/openinterpreter,69068,app,no,,,,,,,,,,,,,,AGENTS.md,,https://qmetrics.net/openinterpreter
+178,scikit-learn,https://github.com/scikit-learn/scikit-learn,68508,library,yes,2025-10-30,2025-10-30,,,,,,,,,,,,,custom,https://qmetrics.net/scikit-learn
+179,Prometheus,https://github.com/prometheus/prometheus,68438,service,yes,2026-03-12,2026-03-12,2026-03-12,,,,,,,,,,,,,https://qmetrics.net/prometheus
+180,Coolify,https://github.com/coollabsio/coolify,68279,service,yes,2025-08-26,2026-02-09,2025-08-26,,,,2026-02-09,,,,,2025-09-15,,,github; open_collective,https://qmetrics.net/coolify
+181,Apache ECharts,https://github.com/apache/echarts,67939,library,yes,2026-04-16,2026-04-16,,,,,,,,,,,,,,https://qmetrics.net/echarts
+182,Chart.js,https://github.com/chartjs/Chart.js,67869,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/chart-js
+183,DeepTutor,https://github.com/HKUDS/DeepTutor,67274,service,yes,2026-03-09,2026-03-09,,,,,,,,,,,,,,https://qmetrics.net/deeptutor
+184,GPT4Free,https://github.com/xtekky/gpt4free,67198,library,yes,2025-08-19,,,2025-08-19,,,,,,,,,,,github; ko_fi; patreon,https://qmetrics.net/gpt4free
+185,Termux,https://github.com/termux/termux-app,66983,app,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/termux
+186,Docusaurus,https://github.com/meta/docusaurus,66906,framework,yes,2026-02-19,2026-02-19,2026-11-06,,,,,,,,,,,,open_collective,https://qmetrics.net/docusaurus
+187,Alacritty,https://github.com/alacritty/alacritty,66532,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/alacritty
+188,I Have ADHD,https://github.com/ayghri/i-have-adhd,66370,library,yes,2026-07-22,2026-08-18,,,,2026-07-22,,,,,,,,,,https://qmetrics.net/i-have-adhd
+189,Warp,https://github.com/warpdotdev/warp,66322,app,yes,2026-04-28,2026-06-24,2026-04-28,,,,,,,,,2026-04-28,,,,https://qmetrics.net/warp
+190,Traefik Labs,https://github.com/traefik/traefik,66043,service,yes,2026-05-20,2026-05-20,2026-05-20,,,,,,,,,,,,github,https://qmetrics.net/traefik
+191,webpack,https://github.com/webpack/webpack,66022,framework,yes,2026-03-13,2026-03-13,2026-10-07,,,,,,,,,,,,,https://qmetrics.net/webpack
+192,Scrapy,https://github.com/scrapy/scrapy,65883,framework,yes,2026-09-16,2026-09-16,,,,,,,,,,,,,,https://qmetrics.net/scrapy
+193,NocoDB,https://github.com/nocodb/nocodb,65735,service,no,,,,,,,,,,,,,,,github,https://qmetrics.net/nocodb
+194,Win11Debloat,https://github.com/Raphire/Win11Debloat,65475,app,no,,,,,,,,,,,,,,,github; ko_fi,https://qmetrics.net/win11debloat
+195,Ghostty,https://github.com/ghostty-org/ghostty,65206,app,yes,2025-09-03,2025-09-03,,,,,,,,,,,,,,https://qmetrics.net/ghostty
+196,Memos,https://github.com/usememos/memos,65077,service,yes,2025-09-17,2025-09-17,,,,,,,,,,,,,github,https://qmetrics.net/memos
+197,LiteLLM,https://github.com/BerriAI/litellm,65051,service,yes,2025-06-05,2025-06-05,,,,,,,,,,,,,custom,https://qmetrics.net/litellm
+198,MarkText,https://github.com/marktext/marktext,64920,app,yes,2026-09-30,2026-09-30,,,,,,,,,,,,,custom; github; open_collective; patreon,https://qmetrics.net/marktext
+199,Magisk,https://github.com/topjohnwu/Magisk,64771,app,yes,2026-04-08,2026-04-08,,,,,,,,,,,,,,https://qmetrics.net/magisk
+200,CleanYourTV,https://github.com/Gathin23/cleanyourtv,64665,app,yes,2026-10-22,2026-10-22,2026-10-22,,,2026-10-22,,,,,,,,,buy_me_a_coffee,https://qmetrics.net/cleanyourtv
+201,Astro,https://github.com/withastro/astro,64661,framework,yes,2026-02-11,2026-02-11,,,,,,,,,,,,,,https://qmetrics.net/astro
+202,Keras,https://github.com/keras-team/keras,64490,framework,yes,2025-08-29,,,,,2025-08-29,,,,,,,,,,https://qmetrics.net/keras
+203,Pake,https://github.com/tw93/Pake,64432,app,yes,2025-12-12,2026-05-05,2026-03-11,2025-12-12,,,,,,,,,,,custom; github,https://qmetrics.net/pake
+204,drawio-desktop,https://github.com/jgraph/drawio-desktop,64415,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/drawio-desktop
+205,openpilot,https://github.com/commaai/openpilot,64391,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/openpilot
+206,TrendRadar,https://github.com/sansan0/TrendRadar,64367,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/trendradar
+207,Ultralytics,https://github.com/ultralytics/ultralytics,64229,library,yes,2026-07-06,2026-07-06,,,,,,,,,,,,,,https://qmetrics.net/ultralytics
+208,Plane,https://github.com/makeplane/plane,64207,service,yes,2025-11-20,2025-12-12,2026-04-20,2025-11-20,,,,,,,,,,,,https://qmetrics.net/plane
+209,Chrome DevTools for agents,https://github.com/ChromeDevTools/chrome-devtools-mcp,63578,library,yes,2026-04-22,2026-04-22,,,,2026-04-22,,,,,,,,,,https://qmetrics.net/chrome-devtools-for-agents
+210,Penpot,https://github.com/penpot/penpot,63460,service,yes,2026-03-10,2026-03-10,,,,,,,,,,,,,,https://qmetrics.net/penpot
+211,Socket.IO,https://github.com/socketio/socket.io,63292,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/socket-io
+212,Voicebox,https://github.com/jamiepine/voicebox,62775,app,no,,,,,,,,,,,,2026-04-25,,,,https://qmetrics.net/voicebox
+213,Pi-hole,https://github.com/pi-hole/pi-hole,62728,service,yes,2026-08-02,2026-08-02,,,,,,,,,,,,,,https://qmetrics.net/pi-hole
+214,Twenty,https://github.com/twentyhq/twenty,62230,service,yes,2025-07-16,2026-08-19,2025-07-16,,,,,,,,,2025-10-06,,,,https://qmetrics.net/twenty
+215,CrewAI,https://github.com/crewAIInc/crewAI,61847,framework,yes,2026-06-17,2026-06-17,,,,,,,,,,,,,,https://qmetrics.net/crewai
+216,bat,https://github.com/sharkdp/bat,61844,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/bat
+217,Rclone,https://github.com/rclone/rclone,61749,app,yes,2026-07-13,2026-07-13,2026-07-13,,,,,,,,,,,,,https://qmetrics.net/rclone
+218,Redux,https://github.com/reduxjs/redux,61407,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/redux
+219,Sway,https://github.com/FuelLabs/sway,61296,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/sway-fuellabs
+220,Lodash,https://github.com/lodash/lodash,61285,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/lodash
+221,Starship,https://github.com/starship/starship,61237,app,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/starship
+222,Nuxt,https://github.com/nuxt/nuxt,61137,framework,yes,2026-08-18,2026-08-18,,,,,,,,,,,,,open_collective,https://qmetrics.net/nuxt
+223,MemPalace,https://github.com/MemPalace/mempalace,60931,service,yes,2026-04-10,2026-04-10,2026-04-12,,,,,,,,,2026-08-07,,,,https://qmetrics.net/mempalace
+224,Jellyfin,https://github.com/jellyfin/jellyfin,60485,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/jellyfin
+225,Spring Framework,https://github.com/spring-projects/spring-framework,60357,framework,yes,2026-10-02,2026-10-02,,,,,,,,,,,,,,https://qmetrics.net/spring-framework
+226,Real-Time Voice Cloning,https://github.com/CorentinJ/Real-Time-Voice-Cloning,60273,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/real-time-voice-cloning
+227,Meilisearch,https://github.com/meilisearch/meilisearch,60210,service,yes,2026-03-16,2026-03-16,,,,,,,,,,,,,,https://qmetrics.net/meilisearch
+228,jQuery,https://github.com/jquery/jquery,60058,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/jquery
+229,Gitea,https://github.com/go-gitea/gitea,59620,service,yes,2026-01-30,2026-01-30,,,,,,,,,,,,,open_collective,https://qmetrics.net/gitea
+230,Motrix,https://github.com/agalwood/Motrix,59609,app,yes,2026-08-13,2026-08-13,2026-08-13,,,,,,,,,,,,,https://qmetrics.net/motrix
+231,OpenCodeReview,https://github.com/alibaba/open-code-review,59362,app,yes,2026-08-10,2026-08-10,2026-08-10,,,,,,,,,,,,,https://qmetrics.net/open-code-review
+232,Zustand,https://github.com/pmndrs/zustand,59192,library,no,,,,,,,,,,,,,,,custom; github,https://qmetrics.net/zustand
+233,OpenManus,https://github.com/FoundationAgents/OpenManus,59099,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/openmanus
+234,Rails,https://github.com/rails/rails,59067,framework,yes,2026-03-31,2026-03-31,,,,,,,,,,,,,,https://qmetrics.net/rails
+235,Appwrite,https://github.com/appwrite/appwrite,58898,service,yes,2025-12-19,2025-12-19,2026-03-06,,,,,,,,,,,,,https://qmetrics.net/appwrite
+236,serviette,https://github.com/pathwaycom/serviette,58595,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/serviette
+237,YOLOv5,https://github.com/ultralytics/yolov5,58379,library,yes,2026-07-04,2026-07-04,,,,,,,,,,,,,,https://qmetrics.net/yolov5
+238,Rich,https://github.com/Textualize/rich,58124,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/rich
+239,Freqtrade,https://github.com/freqtrade/freqtrade,57912,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/freqtrade
+240,PrivateGPT,https://github.com/zylon-ai/private-gpt,57683,service,no,,,,,,,,,,,,,,AGENTS.md; Claude Code,,https://qmetrics.net/private-gpt
+241,FaceSwap,https://github.com/deepfakes/faceswap,57655,app,no,,,,,,,,,,,,,,,github; patreon,https://qmetrics.net/faceswap
+242,goose,https://github.com/aaif-goose/goose,57615,app,yes,2025-09-05,2025-09-05,2026-05-05,2025-11-10,,,,,,,,,,,,https://qmetrics.net/goose
+243,Joplin,https://github.com/laurent22/joplin,57604,app,yes,2026-02-19,,2026-02-19,,,,,,,,,,,,custom; github; patreon,https://qmetrics.net/joplin
+244,Face Recognition,https://github.com/ageitgey/face_recognition,56930,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/face-recognition
+245,You-Get,https://github.com/soimort/you-get,56841,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/you-get
+246,React Router,https://github.com/remix-run/react-router,56668,library,yes,2025-11-26,2025-11-26,2026-02-19,,,,,,,,,,,,open_collective,https://qmetrics.net/react-router
+247,BMad Method,https://github.com/bmad-code-org/BMAD-METHOD,56645,framework,yes,2025-06-07,2026-03-14,2025-06-07,,,,2026-12-05,,,,,,,,buy_me_a_coffee,https://qmetrics.net/bmad-method
+248,PowerShell,https://github.com/PowerShell/PowerShell,56516,app,yes,2026-03-24,,,2026-03-24,,,,,,,,,,,,https://qmetrics.net/powershell
+249,Odoo,https://github.com/odoo/odoo,56482,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/odoo
+250,LX Music,https://github.com/lyswhut/lx-music-desktop,56338,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/lx-music
+251,ImHex,https://github.com/WerWolv/ImHex,56310,app,yes,2026-12-07,2026-12-07,,,,,,,,,,,,,custom; github; ko_fi,https://qmetrics.net/imhex
+252,whisper.cpp,https://github.com/ggml-org/whisper.cpp,56155,library,yes,2026-05-27,2026-05-27,,,,,,,,,,,,,,https://qmetrics.net/whisper-cpp
+253,Ghost,https://github.com/TryGhost/Ghost,56033,service,yes,2025-10-09,2025-10-09,2025-10-21,2026-02-23,,,2026-02-25,,,,,,,Cursor,github; open_collective,https://qmetrics.net/ghost
+254,Gatsby,https://github.com/gatsbyjs/gatsby,55909,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/gatsby
+255,herdr,https://github.com/herdrdev/herdr,55388,app,yes,2026-03-27,2026-03-27,,,,,,,,,,,,,,https://qmetrics.net/herdr
+256,Vue.js,https://github.com/vuejs/core,55159,framework,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/vue-js
+257,Requests,https://github.com/psf/requests,54838,library,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/requests
+258,dive,https://github.com/wagoodman/dive,54808,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/dive
+259,Windows Docker,https://github.com/dockur/windows,54557,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/windows-docker
+260,Material Design Icons,https://github.com/google/material-design-icons,54492,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/material-design-icons
+261,Cherry Studio,https://github.com/CherryHQ/cherry-studio,54403,app,yes,2025-07-30,2025-09-14,2025-07-30,,,,,,,,,,,,,https://qmetrics.net/cherry-studio
+262,Upscayl,https://github.com/upscayl/upscayl,54301,app,no,,,,,,,,,,,,,,,buy_me_a_coffee,https://qmetrics.net/upscayl
+263,PDF.js,https://github.com/mozilla/pdf.js,54285,library,yes,2025-12-23,2025-12-23,,,,,,,,,,2026-02-09,,,,https://qmetrics.net/pdf-js
+264,Fooocus,https://github.com/lllyasviel/Fooocus,54107,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/fooocus
+265,Expo,https://github.com/expo/expo,54077,framework,yes,2026-04-03,2026-06-26,2026-04-03,,,,,,,,,,,,,https://qmetrics.net/expo
+266,Shannon,https://github.com/KeygraphHQ/shannon,53495,app,yes,2025-10-04,,2025-10-04,,,,,,,,,,,,,https://qmetrics.net/shannon
+267,New API,https://github.com/QuantumNous/new-api,53443,service,yes,2026-02-08,2026-02-08,2026-02-08,,,,,,,,,,,,,https://qmetrics.net/new-api
+268,LlamaIndex,https://github.com/run-llama/llama_index,53254,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/llama-index
+269,Prettier,https://github.com/prettier/prettier,52809,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/prettier
+270,Ionic Framework,https://github.com/ionic-team/ionic-framework,52807,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/ionic-framework
+271,etcd,https://github.com/etcd-io/etcd,52721,service,yes,2026-12-09,2026-12-09,,,,,,,,,,,,,,https://qmetrics.net/etcd
+272,DBeaver,https://github.com/dbeaver/dbeaver,52690,app,yes,2026-06-22,2026-06-22,,2026-06-22,,,,,,,,,,,,https://qmetrics.net/dbeaver
+273,Project AIRI,https://github.com/moeru-ai/airi,52337,service,yes,2025-07-06,2025-11-30,2026-03-12,2026-04-27,2026-01-02,2025-07-06,,,,,,,,,github; ko_fi; open_collective; patreon,https://qmetrics.net/airi
+274,jadx,https://github.com/skylot/jadx,52329,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/jadx
+275,Supervision,https://github.com/roboflow/supervision,52042,library,yes,2026-02-04,2026-02-10,2026-02-22,2026-02-04,,,,,,,,,,,,https://qmetrics.net/supervision
+276,Ruff,https://github.com/astral-sh/ruff,51948,app,yes,2026-01-04,2026-03-07,2026-01-04,,,,,,,,,,,,,https://qmetrics.net/ruff
+277,Guava,https://github.com/google/guava,51922,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/guava
+278,Jekyll,https://github.com/jekyll/jekyll,51821,framework,no,,,,,,,,,,,,,,,open_collective; tidelift,https://qmetrics.net/jekyll
+279,3X-UI,https://github.com/MHSanaei/3x-ui,51624,service,yes,2026-06-27,,2026-06-27,,,,,,,,,,,,buy_me_a_coffee; custom; github,https://qmetrics.net/3x-ui
+280,ClickHouse,https://github.com/ClickHouse/ClickHouse,51560,service,yes,2025-08-28,2026-03-02,2025-08-28,2025-10-01,,,,,,,,,,,,https://qmetrics.net/clickhouse
+281,Definitely Typed,https://github.com/DefinitelyTyped/DefinitelyTyped,51529,library,yes,2026-03-16,,2026-03-16,,,,,,,,,,,,,https://qmetrics.net/definitelytyped
+282,go-ethereum,https://github.com/ethereum/go-ethereum,51505,service,yes,2026-02-25,2026-02-25,,,,,,,,,,,,,,https://qmetrics.net/go-ethereum
+283,Spotube,https://github.com/team-spotube/spotube,51339,app,yes,2026-06-30,2026-06-30,,,,,,,,,,2026-10-15,,,open_collective; patreon,https://qmetrics.net/spotube
+284,Pretext,https://github.com/chenglou/pretext,51193,library,yes,2026-03-03,2026-03-09,,,2026-03-03,,,,,,,,,,,https://qmetrics.net/pretext
+285,JSON for Modern C++,https://github.com/nlohmann/json,51191,library,no,,,,,,,,,,,,,,,custom; github,https://qmetrics.net/json
+286,Cypress,https://github.com/cypress-io/cypress,51058,framework,yes,2026-03-09,2026-03-09,2026-03-09,,,,,,,,,,,Cursor,,https://qmetrics.net/cypress
+287,QLib,https://github.com/microsoft/qlib,51057,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/qlib
+288,tmux,https://github.com/tmux/tmux,50976,app,yes,2026-05-16,,,2026-05-16,,,,,,,,,,,github; liberapay,https://qmetrics.net/tmux
+289,Metabase,https://github.com/metabase/metabase,50924,service,yes,2025-04-08,2026-10-27,2025-04-08,2025-07-23,,,,,,,,,,,,https://qmetrics.net/metabase
+290,LocalAI,https://github.com/mudler/LocalAI,50862,service,yes,2025-12-22,2025-12-22,2026-02-21,,,,,,,,,,yes,,github,https://qmetrics.net/localai
+291,Cal.diy,https://github.com/calcom/cal.diy,50815,service,yes,2025-09-02,2025-09-02,2026-01-13,,,,,,,,,,yes,,,https://qmetrics.net/cal-diy
+292,TanStack Query,https://github.com/TanStack/query,50814,library,yes,2026-08-25,2026-08-25,,,,,,,,,,,,,github,https://qmetrics.net/query
+293,Huginn,https://github.com/huginn/huginn,50770,service,no,,,,,,,,,,,,,,,github; ko_fi; thanks_dev,https://qmetrics.net/huginn
+294,pandas,https://github.com/pandas-dev/pandas,50764,library,yes,2025-11-13,2025-11-13,2026-11-15,,,,,,,,,,,,,https://qmetrics.net/pandas
+295,nanobot,https://github.com/HKUDS/nanobot,50743,service,yes,2026-06-01,2026-06-01,,,,,,,,,,,,,,https://qmetrics.net/nanobot
+296,Mastodon,https://github.com/mastodon/mastodon,50659,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/mastodon
+297,Homebrew,https://github.com/Homebrew/brew,50573,app,yes,2025-09-24,2025-09-24,2026-02-02,,,,2026-06-10,,,,,,,MCP config,,https://qmetrics.net/homebrew
+298,AList,https://github.com/AlistGo/alist,50538,service,no,,,,,,,,,,,,,,,custom; ko_fi,https://qmetrics.net/alist
+299,Aider,https://github.com/Aider-AI/aider,50464,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/aider
+300,Bevy,https://github.com/bevyengine/bevy,50418,framework,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/bevy
+301,Bulma,https://github.com/jgthms/bulma,50021,library,no,,,,,,,,,,,,,,,github; patreon,https://qmetrics.net/bulma
+302,Codebase Memory,https://github.com/DeusData/codebase-memory-mcp,49991,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/codebase-memory
+303,Slidev,https://github.com/slidevjs/slidev,49838,framework,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/slidev
+304,htmx,https://github.com/bigskysoftware/htmx,49689,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/htmx
+305,Julia,https://github.com/JuliaLang/julia,49334,framework,yes,2025-05-30,2025-05-30,2025-05-30,,,,,,,,,,,,,https://qmetrics.net/julia
+306,Paperless-ngx,https://github.com/paperless-ngx/paperless-ngx,49275,service,yes,2026-11-10,2026-11-10,,,,,,,,,,,,,github,https://qmetrics.net/paperless-ngx
+307,PixiJS,https://github.com/pixijs/pixijs,49109,library,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/pixijs
+308,Bruno,https://github.com/usebruno/bruno,48863,app,yes,2026-07-16,,2026-07-16,,,,,,,,,,,,,https://qmetrics.net/bruno
+309,exo,https://github.com/exo-explore/exo,48809,app,yes,2025-06-28,2026-01-13,2026-01-13,,2025-06-28,,,,,,,,yes,,,https://qmetrics.net/exo
+310,JeecgBoot,https://github.com/jeecgboot/JeecgBoot,48790,service,no,,,,,,,,,,,,,,AGENTS.md; Claude Code,,https://qmetrics.net/jeecgboot
+311,Day.js,https://github.com/iamkun/dayjs,48622,library,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/dayjs
+312,Omarchy,https://github.com/omacom/omarchy,48542,framework,yes,2026-02-06,2026-02-06,2026-08-07,,,,,,,,,,,,,https://qmetrics.net/omarchy
+313,magpie,https://github.com/yetone/magpie,48461,app,yes,2026-10-02,2026-10-02,2026-10-02,,,,,,,,,,,,,https://qmetrics.net/magpie
+314,AstrBot,https://github.com/AstrBotDevs/AstrBot,48382,service,yes,2025-08-13,2026-01-26,,2025-08-13,,,,,,,,,,,open_collective,https://qmetrics.net/astrbot
+315,CowAgent,https://github.com/zhayujie/CowAgent,48332,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/cowagent
+316,NVM for Windows,https://github.com/nvm-windows/nvm,48321,app,no,,,,,,,,,,,,,,AGENTS.md,,https://qmetrics.net/nvm-for-windows
+317,Discourse,https://github.com/discourse/discourse,48192,service,yes,2025-06-20,2025-08-11,2025-06-20,2025-08-11,2025-08-11,2025-08-11,,,,,,,yes,,,https://qmetrics.net/discourse
+318,LibreChat,https://github.com/LibreChat-AI/LibreChat,48182,service,yes,2026-02-19,2026-02-19,2026-08-12,,,,,,,,,,,,github,https://qmetrics.net/librechat
+319,RxJava,https://github.com/ReactiveX/RxJava,48139,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/rxjava
+320,Gogs,https://github.com/gogs/gogs,48049,service,yes,2026-01-19,2026-01-19,2026-01-28,,,,,,,,,,yes,,,https://qmetrics.net/gogs
+321,acme.sh,https://github.com/acmesh-official/acme.sh,48047,app,yes,2026-03-01,,,2026-03-01,,,,,,,,,,,ko_fi; open_collective,https://qmetrics.net/acme-sh
+322,cobalt,https://github.com/imputnet/cobalt,47938,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/cobalt
+323,Apache Airflow,https://github.com/apache/airflow,47919,service,yes,2025-05-20,2025-05-20,2026-04-25,2026-02-25,,,,,,,,,,,,https://qmetrics.net/airflow
+324,Moment.js,https://github.com/moment/moment,47850,library,yes,2026-08-17,2026-08-17,,,,,,,,,,,,,,https://qmetrics.net/moment
+325,Prisma ORM,https://github.com/prisma/orm,47821,library,yes,2025-11-10,2025-11-10,2026-03-03,,2025-11-10,,,,,,,,yes,,,https://qmetrics.net/prisma-orm
+326,TextGen,https://github.com/oobabooga/textgen,47763,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/textgen
+327,SiYuan,https://github.com/siyuan-note/siyuan,47683,app,yes,2026-06-15,2026-06-15,,,,,,,,,,,,,custom,https://qmetrics.net/siyuan
+328,RSSHub,https://github.com/DIYgod/RSSHub,47672,service,yes,2025-12-29,2025-12-29,,,,,,,,,,,,,,https://qmetrics.net/rsshub
+329,copyparty,https://github.com/9001/copyparty,47628,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/copyparty
+330,GitHub CLI,https://github.com/cli/cli,47612,app,yes,2026-03-24,2026-03-24,,2026-07-24,,,,,,,,,,,,https://qmetrics.net/github-cli
+331,mitmproxy,https://github.com/mitmproxy/mitmproxy,47607,app,yes,2025-10-09,2025-10-09,,,,,,,,,,,,,,https://qmetrics.net/mitmproxy
+332,IINA,https://github.com/iina/iina,47531,app,no,,,,,,,,,,,,,,,github; ko_fi; liberapay,https://qmetrics.net/iina
+333,Pandoc,https://github.com/jgm/pandoc,47352,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/pandoc
+334,Helix,https://github.com/helix-editor/helix,47331,app,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/helix
+335,Files,https://github.com/files-community/Files,47249,app,yes,2026-05-31,2026-05-31,2026-06-23,,,,,,,,,,yes,,github,https://qmetrics.net/files
+336,OkHttp,https://github.com/lysine-dev/okhttp,47138,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/okhttp
+337,Monaco Editor,https://github.com/microsoft/monaco-editor,47057,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/monaco-editor
+338,LosslessCut,https://github.com/mifi/lossless-cut,47048,app,yes,2026-09-30,2026-10-15,2026-09-30,,,,,,,,,,,,custom; github; open_collective,https://qmetrics.net/losslesscut
+339,V2Ray,https://github.com/v2ray/v2ray-core,46898,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/v2ray
+340,Milvus,https://github.com/milvus-io/milvus,46868,service,yes,2026-02-25,2026-05-18,2026-02-25,,,,,,,,,,,,,https://qmetrics.net/milvus
+341,Headscale,https://github.com/juanfont/headscale,46837,service,yes,2025-11-11,2025-11-11,,,,,,,,,,2025-09-09,,,ko_fi,https://qmetrics.net/headscale
+342,Hyperswitch,https://github.com/juspay/hyperswitch,46809,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/hyperswitch
+343,Streamlit,https://github.com/streamlit/streamlit,46752,framework,yes,2025-04-03,2025-09-03,2025-09-03,,2025-04-03,,2026-02-06,,,,,,,,,https://qmetrics.net/streamlit
+344,VeighNa,https://github.com/vnpy/vnpy,46733,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/veighna
+345,Jan,https://github.com/janhq/jan,46652,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/jan
+346,Reactive Resume,https://github.com/reactive-resume/reactive-resume,46597,service,yes,2026-01-24,2026-02-27,2026-01-24,2026-08-24,,,,,,,,,yes,,github; open_collective,https://qmetrics.net/reactive-resume
+347,Rocket.Chat,https://github.com/RocketChat/Rocket.Chat,46572,service,yes,2026-02-24,,2026-08-05,2026-02-24,,,,,,,,,,,,https://qmetrics.net/rocket-chat
+348,GKD,https://github.com/gkd-kit/gkd,46352,app,yes,2026-07-31,2026-07-31,,,,,,,,,,,,,custom,https://qmetrics.net/gkd
+349,Zen Browser,https://github.com/zen-browser/desktop,46325,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/zen-browser
+350,LangGraph,https://github.com/langchain-ai/langgraph,46285,framework,yes,2025-06-10,2025-06-10,,,,,,,,,,,,Claude Code,,https://qmetrics.net/langgraph
+351,Payload,https://github.com/payloadcms/payload,46254,framework,yes,2025-09-04,2025-09-04,2025-10-28,,,,2026-06-12,,,,,2026-02-02,,,,https://qmetrics.net/payload
+352,Bubble Tea,https://github.com/charmbracelet/bubbletea,46145,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/bubbletea
+353,Leaflet,https://github.com/Leaflet/Leaflet,46069,library,yes,2026-11-06,2026-11-06,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/leaflet
+354,Kazumi,https://github.com/Predidit/Kazumi,46056,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/kazumi
+355,Sentry,https://github.com/getsentry/sentry,45990,service,yes,2025-06-17,2025-10-30,2025-06-17,,,,,,,,,2025-07-24,,,,https://qmetrics.net/sentry
+356,zx,https://github.com/google/zx,45893,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/zx
+357,Logseq,https://github.com/logseq/logseq,45872,app,yes,2025-09-25,2025-09-25,2026-05-16,,,,,,,,,,,,open_collective,https://qmetrics.net/logseq
+358,AdminLTE,https://github.com/ColorlibHQ/AdminLTE,45720,library,yes,2026-10-08,2026-10-08,,,,,,,,,,,,,custom; github,https://qmetrics.net/adminlte
+359,Project NOMAD,https://github.com/Crosstalk-Solutions/project-nomad,45498,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/project-nomad
+360,gRPC,https://github.com/grpc/grpc,45495,framework,yes,2026-01-15,2026-06-15,,,,2026-01-15,,,,,,,,,,https://qmetrics.net/grpc
+361,Jest,https://github.com/jestjs/jest,45457,framework,yes,2025-12-12,,2025-12-12,2025-12-12,,,,,,,,,,,open_collective,https://qmetrics.net/jest
+362,fd,https://github.com/sharkdp/fd,45448,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/fd
+363,CCXT,https://github.com/ccxt/ccxt,45213,library,yes,2026-05-11,2026-06-24,2026-05-11,,,,,,,,,,,,open_collective,https://qmetrics.net/ccxt
+364,pyenv,https://github.com/pyenv/pyenv,45192,app,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/pyenv
+365,Cobra,https://github.com/spf13/cobra,45027,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/cobra
+366,React Hook Form,https://github.com/react-hook-form/react-hook-form,44940,library,no,,,,,,,,,,,,,,,custom; github; open_collective,https://qmetrics.net/react-hook-form
+367,fabric,https://github.com/danielmiessler/Fabric,44930,app,no,,,,,,,,,,,,,,,buy_me_a_coffee; github,https://qmetrics.net/fabric
+368,EasySpider,https://github.com/NaiboWang/EasySpider,44843,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/easyspider
+369,Sunshine,https://github.com/SunshineStream/Sunshine,44834,service,yes,2026-05-19,2026-05-19,,,,,,,,,,,,,,https://qmetrics.net/sunshine
+370,Apache Spark,https://github.com/apache/spark,44782,framework,yes,2026-02-20,2026-02-20,2026-03-31,,,,,,,,,,yes,,,https://qmetrics.net/spark
+371,Meteor,https://github.com/meteor/meteor,44779,framework,yes,2026-02-06,2026-02-06,2026-02-06,,,,,,,,,,,,,https://qmetrics.net/meteor
+372,JSON Crack,https://github.com/AykutSarac/jsoncrack.com,44720,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/jsoncrack-com
+373,Zod,https://github.com/colinhacks/zod,44608,library,yes,2025-08-23,2025-11-18,2025-08-23,,2025-11-18,,2026-08-16,,,,,2026-06-10,yes,,github,https://qmetrics.net/zod
+374,Ray,https://github.com/ray-project/ray,44527,framework,yes,2025-08-11,2026-07-14,2026-05-04,,,2025-08-11,,,,,,,,,,https://qmetrics.net/ray
+375,Kong Gateway,https://github.com/Kong/kong,44479,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/kong
+376,Puter,https://github.com/HeyPuter/puter,44377,service,yes,2026-05-25,2026-05-25,2026-07-07,,,,,,,,,,,,github,https://qmetrics.net/puter
+377,Gradio,https://github.com/gradio-app/gradio,44306,framework,yes,2026-02-24,2026-02-24,2026-04-02,,,,,,,,,,,,,https://qmetrics.net/gradio
+378,AirLLM,https://github.com/lyogavin/airllm,44293,library,no,,,,,,,,,,,,,,,buy_me_a_coffee; github,https://qmetrics.net/airllm
+379,Yazi,https://github.com/sxyazi/yazi,44123,app,yes,2026-07-25,2026-07-25,,,,,,,,,,,,,,https://qmetrics.net/yazi
+380,Babel,https://github.com/babel/babel,44092,library,yes,2026-08-16,2026-08-16,,,,,,,,,,,,,,https://qmetrics.net/babel
+381,VoxCPM,https://github.com/OpenBMB/VoxCPM,44078,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/voxcpm
+382,Parcel,https://github.com/parcel-bundler/parcel,44033,framework,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/parcel
+383,Manim Community,https://github.com/ManimCommunity/manim,44013,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/manim-manimcommunity
+384,Stats,https://github.com/exelban/stats,43996,app,no,,,,,,,,,,,,,,,custom; github; ko_fi; patreon,https://qmetrics.net/stats
+385,DuckDB,https://github.com/duckdb/duckdb,43980,library,yes,2026-04-28,2026-06-05,2026-04-28,,,,,,,,,,,,,https://qmetrics.net/duckdb
+386,react-use,https://github.com/streamich/react-use,43973,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/react-use
+387,Retrofit,https://github.com/lysine-dev/retrofit,43943,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/retrofit
+388,Sniffnet,https://github.com/GyulyVGC/sniffnet,43853,app,no,,,,,,,,,,,,,,,custom; github; patreon,https://qmetrics.net/sniffnet
+389,aria2,https://github.com/aria2/aria2,43808,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/aria2
+390,Postiz,https://github.com/gitroomhq/postiz-app,43729,service,yes,2025-07-17,,2026-01-30,2025-07-17,,,,,,,,,,AGENTS.md,open_collective,https://qmetrics.net/postiz
+391,OpenViking,https://github.com/volcengine/OpenViking,43624,service,no,,,,,,,,,,,,,,AGENTS.md,,https://qmetrics.net/openviking
+392,Agno,https://github.com/agno-agi/agno,43493,service,yes,2025-10-02,2026-02-05,2026-01-10,,2025-10-02,,,,,,,,,,,https://qmetrics.net/agno
+393,Xray-core,https://github.com/XTLS/Xray-core,43470,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/xray-core
+394,DeepSpeed,https://github.com/deepspeedai/DeepSpeed,43438,library,yes,2026-03-13,2026-03-13,2026-10-12,,,,,,,,,,,,,https://qmetrics.net/deepspeed
+395,daisyUI,https://github.com/saadeghi/daisyui,43197,library,yes,2025-09-24,,,2025-09-24,,,2026-08-20,,,,,,,AGENTS.md,github; open_collective,https://qmetrics.net/daisyui
+396,Lightpanda,https://github.com/lightpanda-io/browser,43172,app,yes,2026-05-08,2026-05-08,2026-05-08,,,,,,,,,,,,,https://qmetrics.net/lightpanda
+397,OpenHuman,https://github.com/tinyhumansai/openhuman,43165,app,yes,2026-01-28,2026-03-20,2026-01-28,,,,,,,,,,yes,,,https://qmetrics.net/openhuman
+398,fuels-ts,https://github.com/FuelLabs/fuels-ts,42856,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/fuels-ts
+399,Open Notebook,https://github.com/lfnovo/open-notebook,42841,service,yes,2025-10-24,2026-07-10,2025-10-24,,,,2026-07-19,,,,,,,,,https://qmetrics.net/open-notebook
+400,Chatbox,https://github.com/chatboxai/chatbox,42739,app,yes,2026-07-28,,2026-07-28,,,,2026-07-28,,,,,,,,github,https://qmetrics.net/chatbox
+401,fastlane,https://github.com/fastlane/fastlane,42646,app,yes,2026-10-02,2026-10-02,,2026-10-02,,,,,,,,,,,open_collective,https://qmetrics.net/fastlane
+402,qBittorrent,https://github.com/qbittorrent/qBittorrent,42456,app,yes,2026-07-06,2026-07-06,,,,,,,,,,,,,custom,https://qmetrics.net/qbittorrent
+403,Handy,https://github.com/cjpais/Handy,42448,app,yes,2025-07-28,2025-11-06,2025-07-28,,,,,,,,,,,,buy_me_a_coffee; custom; github; ko_fi,https://qmetrics.net/handy
+404,Alamofire,https://github.com/Alamofire/Alamofire,42390,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/alamofire
+405,Black,https://github.com/psf/black,42295,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/black
+406,Tabler,https://github.com/tabler/tabler,42253,library,yes,2026-07-27,,2026-07-27,,,,,,,,,,,,github; open_collective,https://qmetrics.net/tabler
+407,ShareX,https://github.com/ShareX/ShareX,42200,app,no,,,,,,,,,,,,,,MCP config,github,https://qmetrics.net/sharex
+408,ERPNext,https://github.com/frappe/erpnext,42137,service,yes,2026-12-10,2026-12-10,2026-12-10,,,,,,,,,,,,,https://qmetrics.net/erpnext
+409,Faiss,https://github.com/facebookresearch/faiss,42109,library,yes,2026-12-03,2026-12-03,,,,,,,,,,,,,,https://qmetrics.net/faiss
+410,Maigret,https://github.com/soxoj/maigret,41934,app,no,,,,,,,,,,,,,,,buy_me_a_coffee; github; patreon,https://qmetrics.net/maigret
+411,Swiper,https://github.com/nolimits4web/swiper,41918,library,no,,,,,,,,,,,,,,,custom; github,https://qmetrics.net/swiper
+412,PHP,https://github.com/php/php-src,41903,framework,yes,2026-09-08,2026-09-08,,,,,,,,,,,,,,https://qmetrics.net/php
+413,Hexo,https://github.com/hexojs/hexo,41793,framework,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/hexo
+414,uni-app,https://github.com/dcloudio/uni-app,41703,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/uni-app
+415,Outline,https://github.com/outline/outline,41559,service,yes,2025-11-27,2025-11-27,2026-10-13,,,,,,,,,,,,github,https://qmetrics.net/outline
+416,PostHog,https://github.com/PostHog/posthog,41545,service,yes,2025-02-25,2025-09-23,2025-02-25,,2025-02-25,,2026-07-16,,,,,2026-03-16,yes,,,https://qmetrics.net/posthog
+417,IT Tools,https://github.com/CorentinTh/it-tools,41495,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/it-tools
+418,Yarn,https://github.com/yarnpkg/yarn,41455,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/yarn
+419,Colossal-AI,https://github.com/hpcaitech/ColossalAI,41426,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/colossalai
+420,Chatwoot,https://github.com/chatwoot/chatwoot,41410,service,yes,2025-05-17,2025-05-17,2025-05-17,,,,,2025-05-17,,,,,yes,,github; open_collective,https://qmetrics.net/chatwoot
+421,NewPipe,https://github.com/TeamNewPipe/NewPipe,41400,app,no,,,,,,,,,,,,,,,custom; liberapay,https://qmetrics.net/newpipe
+422,ToolJet,https://github.com/ToolJet/ToolJet,41383,service,yes,2026-03-19,2026-08-18,2026-08-18,2026-03-19,,,,,,,,,yes,,,https://qmetrics.net/tooljet
+423,Appsmith,https://github.com/appsmithorg/appsmith,41373,service,yes,2025-04-11,,,,2025-04-11,,,,,,,,,AGENTS.md,,https://qmetrics.net/appsmith
+424,oh-my-claudecode,https://github.com/Yeachan-Heo/oh-my-claudecode,41347,library,yes,2026-01-09,2026-01-09,2026-02-18,,,,,,,,,2026-01-28,,,github,https://qmetrics.net/oh-my-claudecode
+425,Nushell,https://github.com/nushell/nushell,41319,app,yes,2026-04-08,2026-04-08,2026-04-08,,,,,,,,,,yes,,,https://qmetrics.net/nushell
+426,Marker,https://github.com/datalab-to/marker,41254,app,yes,2026-12-15,2026-12-15,2026-12-15,,,,,,,,,,,,,https://qmetrics.net/marker
+427,Codewhale,https://github.com/codewhale-hq/Codewhale,41253,app,yes,2026-01-20,2026-01-20,2026-06-12,,,,,,,,,,,,buy_me_a_coffee; github,https://qmetrics.net/codewhale
+428,PageIndex,https://github.com/VectifyAI/PageIndex,41243,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/pageindex
+429,Obscura,https://github.com/h4ckf0r0day/obscura,41170,service,yes,2026-06-18,2026-06-18,2026-11-23,,,,,,,,,,,,,https://qmetrics.net/obscura
+430,LightRAG,https://github.com/HKUDS/LightRAG,41163,service,yes,2025-10-09,2025-10-10,2026-01-22,,,,,,2025-10-09,,,,,,,https://qmetrics.net/lightrag
+431,croc,https://github.com/schollz/croc,41152,app,yes,2026-08-22,2026-08-22,,,,,,,,,,,,,github,https://qmetrics.net/croc
+432,NW.js,https://github.com/nwjs/nw.js,41139,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/nw-js
+433,zoxide,https://github.com/ajeetdsouza/zoxide,41101,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/zoxide
+434,omp,https://github.com/can1357/oh-my-pi,41099,app,yes,2025-11-14,2025-11-14,,,,,,,,,,,,,,https://qmetrics.net/omp
+435,Phaser,https://github.com/phaserjs/phaser,41040,framework,no,,,,,,,,,,,,,,,custom; github,https://qmetrics.net/phaser
+436,tRPC,https://github.com/trpc/trpc,41014,library,yes,2026-11-04,2026-11-04,2026-11-04,,,,,,,,,,,,github; open_collective,https://qmetrics.net/trpc
+437,styled-components,https://github.com/styled-components/styled-components,41002,library,yes,2026-01-10,2026-01-10,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/styled-components
+438,Playwright MCP,https://github.com/microsoft/playwright-mcp,40994,service,yes,2026-02-06,2026-11-10,2026-02-06,,,,,,,,,,,,,https://qmetrics.net/playwright-mcp
+439,ruoyi-vue-pro,https://github.com/YunaiV/ruoyi-vue-pro,40978,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/ruoyi-vue-pro
+440,Hyprland,https://github.com/hyprwm/Hyprland,40974,app,yes,2026-05-27,2026-05-27,,,,,,,,,,,,,ko_fi,https://qmetrics.net/hyprland
+441,Polars,https://github.com/pola-rs/polars,40840,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/polars
+442,TiDB,https://github.com/pingcap/tidb,40831,service,yes,2025-10-10,2025-10-10,2025-10-10,,,,,,,,,,,,,https://qmetrics.net/tidb
+443,Tailscale,https://github.com/tailscale/tailscale,40798,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/tailscale
+444,Chakra UI,https://github.com/chakra-ui/chakra-ui,40795,library,yes,2025-09-30,,2025-09-30,,,,,,,,,,,,github; open_collective; patreon,https://qmetrics.net/chakra-ui
+445,Umami,https://github.com/umami-software/umami,40779,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/umami
+446,Halo,https://github.com/halo-dev/halo,40677,service,yes,2026-05-09,2026-05-09,2026-05-09,2026-05-09,,,2026-05-09,,,,,,,,,https://qmetrics.net/halo
+447,github-chinese,https://github.com/maboloshi/github-chinese,40638,library,yes,2025-10-28,,,2025-10-28,,,,,,,,,,,,https://qmetrics.net/github-chinese
+448,Novu,https://github.com/novuhq/novu,40508,service,yes,2025-09-24,2026-02-25,2026-01-25,,2025-09-24,,,,,,,,,,,https://qmetrics.net/novu
+449,drawDB,https://github.com/drawdb-io/drawdb,40508,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/drawdb
+450,SearXNG,https://github.com/searxng/searxng,40504,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/searxng
+451,Fiber,https://github.com/gofiber/fiber,40484,framework,yes,2025-05-18,2025-05-18,,2025-07-15,,,,,,,,,,,,https://qmetrics.net/fiber
+452,ARTEX,https://github.com/BaaRai/ARTEX,40473,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/artex
+453,ShellCheck,https://github.com/koalaman/shellcheck,40455,app,yes,2026-05-16,,2026-05-16,,,,,,,,,,,,,https://qmetrics.net/shellcheck
+454,Nuwa Skill,https://github.com/alchaincyf/nuwa-skill,40388,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/nuwa-skill
+455,Ink,https://github.com/vadimdemedes/ink,40385,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/ink
+456,esbuild,https://github.com/evanw/esbuild,40335,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/esbuild
+457,book-to-skill,https://github.com/virgiliojr94/book-to-skill,40314,app,yes,2026-08-23,2026-08-23,2026-08-23,,,,,,,,,,,,github,https://qmetrics.net/book-to-skill
+458,Video.js,https://github.com/videojs/video.js,40313,library,yes,2025-07-29,2026-07-27,2025-07-29,,,,,,,,,2025-10-08,,,,https://qmetrics.net/video-js
+459,llmfit,https://github.com/AlexsJones/llmfit,40276,app,yes,2026-02-15,2026-02-15,,,,,,,,,,,,,,https://qmetrics.net/llmfit
+460,Insomnia,https://github.com/Kong/insomnia,40223,app,yes,2026-04-14,2026-04-14,2026-04-14,,,,,,,,,,,,,https://qmetrics.net/insomnia
+461,Trivy,https://github.com/aquasecurity/trivy,40187,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/trivy
+462,Dioxus,https://github.com/DioxusLabs/dioxus,40151,framework,yes,2025-12-29,2025-12-29,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/dioxus
+463,ChatTTS by 2Noise,https://github.com/2noise/ChatTTS,40065,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/chattts
+464,Vibe-Trading,https://github.com/HKUDS/Vibe-Trading,40046,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/vibe-trading
+465,GORM,https://github.com/go-gorm/gorm,40027,library,no,,,,,,,,,,,,,,,github; open_collective; patreon,https://qmetrics.net/gorm
+466,MindsHub,https://github.com/mindsdb/mindshub,39911,service,yes,2026-06-16,,2026-06-16,,,,,,,,,,,,,https://qmetrics.net/mindshub
+467,GoogleTest,https://github.com/google/googletest,39876,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/googletest
+468,Mattermost,https://github.com/mattermost/mattermost,39853,service,yes,2026-04-22,2026-04-22,2026-11-26,,,,,,,,,,,,,https://qmetrics.net/mattermost
+469,Spacedrive,https://github.com/spacedriveapp/spacedrive,39801,app,yes,2025-10-11,2025-10-11,2026-09-15,,,,,,,,,,,,open_collective,https://qmetrics.net/spacedrive
+470,SGLang,https://github.com/sgl-project/sglang,39801,service,yes,2026-02-15,,2026-02-15,,,,,,,,,,,,,https://qmetrics.net/sglang
+471,DevDocs,https://github.com/freeCodeCamp/devdocs,39716,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/devdocs
+472,LangExtract,https://github.com/google/langextract,39698,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/langextract
+473,Quivr,https://github.com/The-Vibe-Company/quivr,39694,service,yes,2026-09-03,2026-09-03,2026-09-03,,,,,,,,,,,,,https://qmetrics.net/quivr
+474,RevokeMsgPatcher,https://github.com/huiyadanli/RevokeMsgPatcher,39643,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/revokemsgpatcher
+475,Retrieval-based-Voice-Conversion-WebUI,https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI,39613,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/retrieval-based-voice-conversion-webui
+476,LevelDB,https://github.com/google/leveldb,39611,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/leveldb
+477,FastChat,https://github.com/lm-sys/FastChat,39555,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/fastchat
+478,DSPy,https://github.com/stanfordnlp/dspy,39510,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/dspy
+479,Folo,https://github.com/RSSNext/Folo,39488,app,yes,2025-07-28,2025-09-22,2025-07-28,2025-08-04,,,2026-07-25,,,,,,,,,https://qmetrics.net/folo
+480,Trilium Notes,https://github.com/TriliumNext/Trilium,39459,app,yes,2025-07-21,,2025-07-21,,,,,,,,,2026-04-01,,,buy_me_a_coffee; custom; github; liberapay,https://qmetrics.net/trilium
+481,WeKnora,https://github.com/Tencent/WeKnora,39441,service,no,,,,,,,,,,,,,,AGENTS.md,,https://qmetrics.net/weknora
+482,xyflow,https://github.com/xyflow/xyflow,39379,library,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/xyflow
+483,Tiptap,https://github.com/ueberdosis/tiptap,39294,library,yes,2026-05-15,2026-05-15,2026-05-15,2026-12-01,2026-12-01,,2026-09-14,,,,,,yes,,,https://qmetrics.net/tiptap
+484,AdGuard Home,https://github.com/AdguardTeam/AdGuardHome,39290,service,no,,,,,,,,,,,,,,AGENTS.md,,https://qmetrics.net/adguardhome
+485,CopilotKit,https://github.com/CopilotKit/CopilotKit,39264,framework,yes,2025-07-04,2026-02-13,2026-02-13,,2025-07-04,,,,,,,2026-02-13,,,,https://qmetrics.net/copilotkit
+486,Docker Compose,https://github.com/docker/compose,39203,app,yes,2026-03-23,2026-07-21,2026-03-23,,,,,,,,,,yes,,,https://qmetrics.net/compose
+487,Lapce,https://github.com/lapce/lapce,39199,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/lapce
+488,Harness,https://github.com/harness/harness,39089,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/harness
+489,Dokploy,https://github.com/Dokploy/dokploy,39054,service,yes,2026-08-27,,2026-08-27,,,,,,,,,,,,github; open_collective,https://qmetrics.net/dokploy
+490,Preact,https://github.com/preactjs/preact,39049,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/preact
+491,Directus,https://github.com/directus/directus,39007,service,yes,2025-11-11,2026-01-30,2026-01-30,2025-11-11,,,,,,,,,,,github,https://qmetrics.net/directus
+492,Portainer,https://github.com/portainer/portainer,38992,service,yes,2026-02-04,,2026-02-04,,,,,,,,,,,,,https://qmetrics.net/portainer
+493,Tesseract.js,https://github.com/naptha/tesseract.js,38901,library,no,,,,,,,,,,,,,,,custom; open_collective; tidelift,https://qmetrics.net/tesseract-js
+494,Servo,https://github.com/servo/servo,38883,library,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/servo
+495,Open Generative AI,https://github.com/Anil-matcha/Open-Generative-AI,38855,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/open-generative-ai
+496,MCP for Blender,https://github.com/ahujasid/mcp-for-blender,38828,library,yes,2026-11-26,,,,,,2026-11-26,,,,,,,,,https://qmetrics.net/mcp-for-blender
+497,QwenPaw,https://github.com/agentscope-ai/QwenPaw,38765,service,no,,,,,,,,,,,,,,AGENTS.md,,https://qmetrics.net/qwenpaw
+498,Materialize,https://github.com/Dogfalo/materialize,38759,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/materialize
+499,Vorssaint,https://github.com/vorssaint/vorssaint-utils,38720,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/vorssaint
+500,Rufus,https://github.com/pbatard/rufus,38682,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/rufus
+501,Glance,https://github.com/glanceapp/glance,38632,service,no,,,,,,,,,,,,,,,github; patreon,https://qmetrics.net/glance
+502,Istio,https://github.com/istio/istio,38588,service,yes,2025-08-19,,,2025-08-19,,,,,,,,,,,,https://qmetrics.net/istio
+503,Frigate NVR,https://github.com/blakeblackshear/frigate,38573,service,yes,2025-10-23,2026-05-20,2026-05-20,2025-12-07,2025-10-23,,,,,,,,yes,,,https://qmetrics.net/frigate
+504,ASP.NET Core,https://github.com/dotnet/aspnetcore,38567,framework,yes,2025-05-20,,2026-03-27,2025-05-20,,,,,,,,,,AGENTS.md; MCP config,,https://qmetrics.net/aspnetcore
+505,Langfuse,https://github.com/langfuse/langfuse,38555,service,yes,2025-05-18,2025-05-18,,,,,,,,,,,,,,https://qmetrics.net/langfuse
+506,Vane,https://github.com/ItzCrazyKns/Vane,38510,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/vane
+507,Firecracker,https://github.com/firecracker-microvm/firecracker,38480,service,yes,2026-12-09,2026-12-09,,,,,,,,,,,,,,https://qmetrics.net/firecracker
+508,Khoj,https://github.com/khoj-ai/khoj,38442,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/khoj
+509,Recordly,https://github.com/webadderallorg/Recordly,38398,app,yes,2026-03-16,,,2026-03-16,,,,,,,,,,,github; ko_fi,https://qmetrics.net/recordly
+510,Keycloak,https://github.com/keycloak/keycloak,38353,service,yes,2026-07-14,2026-09-25,2026-11-19,2026-07-14,,,,,,,,,,,,https://qmetrics.net/keycloak
+511,V,https://github.com/vlang/v,38249,framework,yes,2026-02-06,2026-02-06,,,,,,,,,,,,,github; open_collective; patreon,https://qmetrics.net/v
+512,MPAndroidChart,https://github.com/PhilJay/MPAndroidChart,38184,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/mpandroidchart
+513,claude-bughunter,https://github.com/elementalsouls/Claude-BugHunter,38176,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/claude-bughunter
+514,impress.js,https://github.com/impress/impress.js,38150,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/impress-js
+515,MediaPipe,https://github.com/google-ai-edge/mediapipe,38148,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/mediapipe
+516,Buzz,https://github.com/block/buzz,38092,service,yes,2026-03-09,2026-03-09,2026-06-02,,,,2026-06-02,,,,,,yes,,,https://qmetrics.net/buzz
+517,Textual,https://github.com/Textualize/textual,37964,framework,no,,,,,,,,,,,,,,,github,https://qmetrics.net/textual
+518,restic,https://github.com/restic/restic,37917,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/restic
+519,CasaOS,https://github.com/IceWhaleTech/CasaOS,37862,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/casaos
+520,Nextcloud,https://github.com/nextcloud/server,37834,service,yes,2026-06-02,2026-06-02,2026-06-02,,,,,,,,,,,,custom,https://qmetrics.net/nextcloud
+521,Taro,https://github.com/NervJS/taro,37784,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/taro
+522,Medusa,https://github.com/medusajs/medusa,37707,framework,yes,2026-01-05,2026-10-21,2026-01-05,,,,,,,,,,,Cursor,github,https://qmetrics.net/medusa
+523,1Panel,https://github.com/1Panel-dev/1Panel,37652,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/1panel
+524,arthas,https://github.com/alibaba/arthas,37648,app,yes,2025-12-24,2025-12-24,,,,,,,,,,,,,,https://qmetrics.net/arthas
+525,One API,https://github.com/songquanpeng/one-api,37558,service,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/one-api
+526,Next AI Draw.io,https://github.com/DayuanJiang/next-ai-draw-io,37540,service,no,,,,,,,,,,,,,,,github,https://qmetrics.net/next-ai-draw-io
+527,AgentScope,https://github.com/agentscope-ai/agentscope,37520,framework,yes,2025-11-03,,,2025-11-03,,2026-01-19,,,,,,,,,,https://qmetrics.net/agentscope
+528,Fastify,https://github.com/fastify/fastify,37496,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/fastify
+529,Marked,https://github.com/markedjs/marked,37359,library,yes,2026-10-12,2026-10-12,,,,,,,,,,,,,,https://qmetrics.net/marked
+530,PyTorch Image Models,https://github.com/huggingface/pytorch-image-models,37353,library,yes,2025-10-06,2026-09-26,2025-10-06,,,,,,,,,,,,github,https://qmetrics.net/pytorch-image-models
+531,Wails,https://github.com/wailsapp/wails,37350,framework,yes,2025-12-10,2025-12-10,2026-10-26,,,,,,,,,,,,github,https://qmetrics.net/wails
+532,bitchat,https://github.com/permissionlesstech/bitchat,37339,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/bitchat
+533,UTM,https://github.com/utmapp/UTM,37317,app,yes,2026-06-08,2026-06-08,2026-07-31,,,,,,,,,,yes,,custom; github,https://qmetrics.net/utm
+534,pnpm,https://github.com/pnpm/pnpm,37260,app,yes,2026-01-16,2026-01-16,2026-09-16,,,,,,,,,,,Gemini CLI,github; open_collective,https://qmetrics.net/pnpm
+535,RustFS,https://github.com/rustfs/rustfs,37215,service,yes,2025-09-09,2025-09-09,2026-01-21,2026-02-02,,2026-10-29,,,,,,,,,,https://qmetrics.net/rustfs
+536,SmartTube,https://github.com/yuliskov/SmartTube,37186,app,no,,,,,,,,,,,,,,,ko_fi; patreon,https://qmetrics.net/smarttube
+537,Solid,https://github.com/solidjs/solid,37089,library,yes,2026-02-12,2026-11-18,,,2026-02-12,,,,,,,,,,open_collective,https://qmetrics.net/solid
+538,GraphRAG,https://github.com/microsoft/graphrag,37040,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/graphrag
+539,mise-en-place,https://github.com/jdx/mise,37031,app,yes,2025-07-12,2026-04-15,2025-07-20,,2025-07-12,,2026-06-25,,,,,,yes,,,https://qmetrics.net/mise
+540,Shadowsocks for Android,https://github.com/shadowsocks/shadowsocks-android,36891,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/shadowsocks-for-android
+541,JAX,https://github.com/jax-ml/jax,36775,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/jax
+542,CyberChef,https://github.com/gchq/CyberChef,36739,app,yes,2026-07-01,2026-07-01,,,,,,,,,,,,,,https://qmetrics.net/cyberchef
+543,SillyTavern,https://github.com/SillyTavern/SillyTavern,36727,service,yes,2025-07-19,,,,,2025-07-19,,,,,,,,,,https://qmetrics.net/sillytavern
+544,TypeORM,https://github.com/typeorm/typeorm,36701,library,yes,2025-11-21,,,2025-11-21,,,,,,,,,,,open_collective,https://qmetrics.net/typeorm
+545,Zellij,https://github.com/zellij-org/zellij,36664,app,no,,,,,,,,,,,,,,,github; ko_fi; liberapay,https://qmetrics.net/zellij
+546,jq,https://github.com/jqlang/jq,36646,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/jq
+547,Vault,https://github.com/hashicorp/vault,36639,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/vault
+548,mihomo,https://github.com/MetaCubeX/mihomo,36616,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/mihomo
+549,Drizzle ORM,https://github.com/drizzle-team/drizzle-orm,36602,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/drizzle-orm
+550,SeaweedFS,https://github.com/seaweedfs/seaweedfs,36562,service,no,,,,,,,,,,,,,,AGENTS.md,github; patreon,https://qmetrics.net/seaweedfs
+551,FreeCAD,https://github.com/FreeCAD/FreeCAD,36538,app,yes,2026-11-07,2026-11-07,,,,,,,,,,,,,custom; github; open_collective,https://qmetrics.net/freecad
+552,Motion,https://github.com/motiondivision/motion,36395,library,yes,2025-04-24,2025-06-30,2026-01-05,,2025-04-24,,,,,,,,,,custom,https://qmetrics.net/motion
+553,changedetection.io,https://github.com/dgtlmoon/changedetection.io,36390,service,no,,,,,,,,,,,,,,,github,https://qmetrics.net/changedetection-io
+554,Laya,https://github.com/NandhaKishorM/laya,36332,library,yes,2026-09-24,2026-09-24,,,,,,,,,,,,,github,https://qmetrics.net/laya
+555,PentAGI,https://github.com/vxcontrol/pentagi,36165,service,yes,2026-03-26,,2026-03-26,,,,,,,,,,,,,https://qmetrics.net/pentagi
+556,Carbon,https://github.com/carbon-app/carbon,36164,service,no,,,,,,,,,,,,,,,github,https://qmetrics.net/carbon
+557,kitty,https://github.com/kovidgoyal/kitty,36153,app,yes,2026-03-03,,,2026-03-03,,,,,,,,,,,custom; github; liberapay; patreon,https://qmetrics.net/kitty
+558,Refine,https://github.com/refinedev/refine,36139,framework,no,,,,,,,,,,,,,,,github,https://qmetrics.net/refine
+559,ntfy,https://github.com/binwiederhier/ntfy,36086,service,no,,,,,,,,,,,,,,,github; liberapay,https://qmetrics.net/ntfy
+560,Qdrant,https://github.com/qdrant/qdrant,36024,service,yes,2026-10-21,,2026-10-21,,,,,,,,,,,,,https://qmetrics.net/qdrant
+561,Filee,https://github.com/KnifeLemon/Filee,36002,app,no,,,,,,,,,,,,,,,custom; github; ko_fi; patreon,https://qmetrics.net/filee
+562,raylib,https://github.com/raysan5/raylib,35979,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/raylib
+563,CloakBrowser,https://github.com/CloakHQ/CloakBrowser,35854,library,no,,,,,,,,,,,,,,,ko_fi,https://qmetrics.net/cloakbrowser
+564,Web-Check,https://github.com/lissy93/web-check,35802,service,no,,,,,,,,,,,,,,,github,https://qmetrics.net/web-check
+565,Lottie for Android,https://github.com/airbnb/lottie-android,35801,library,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/lottie-for-android
+566,vim-plug,https://github.com/junegunn/vim-plug,35791,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/vim-plug
+567,btop,https://github.com/aristocratos/btop,35733,app,no,,,,,,,,,,,,,,,custom; github; ko_fi,https://qmetrics.net/btop
+568,Claude SEO,https://github.com/AgriciDaniel/claude-seo,35730,library,yes,2026-03-09,2026-04-15,2026-03-09,,,,,,,,,,,,,https://qmetrics.net/claude-seo
+569,Koa,https://github.com/koajs/koa,35674,framework,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/koa
+570,Cua,https://github.com/trycua/cua,35660,framework,yes,2026-07-17,2026-07-17,2026-08-09,,,,,,,,,,,,github,https://qmetrics.net/cua
+571,OCRmyPDF,https://github.com/ocrmypdf/OCRmyPDF,35564,app,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/ocrmypdf
+572,husky,https://github.com/typicode/husky,35418,library,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/husky
+573,Laravel,https://github.com/laravel/framework,35413,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/laravel
+574,fullPage.js,https://github.com/alvarotrigo/fullPage.js,35340,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/fullpage-js
+575,K9s,https://github.com/derailed/k9s,35285,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/k9s
+576,GitHub MCP Server,https://github.com/github/github-mcp-server,35257,service,yes,2025-11-18,,,2025-11-18,,,,,,,,,,,,https://qmetrics.net/github-mcp-server
+577,Diffusers,https://github.com/huggingface/diffusers,35102,library,yes,2026-06-16,2026-06-16,2026-06-16,,,,,,,,,,yes,,,https://qmetrics.net/diffusers
+578,Netty,https://github.com/netty/netty,35072,framework,yes,2026-10-30,2026-10-30,2026-10-30,,,,,,,,,,,,,https://qmetrics.net/netty
+579,Backstage,https://github.com/backstage/backstage,35045,service,yes,2025-07-17,2026-02-24,2026-02-15,2025-07-17,,,,,,,,,,,,https://qmetrics.net/backstage
+580,Nginx Proxy Manager,https://github.com/NginxProxyManager/nginx-proxy-manager,35038,service,yes,2026-11-16,2026-11-16,2026-11-16,,,,,,,,,,,,,https://qmetrics.net/nginx-proxy-manager
+581,detectron2,https://github.com/facebookresearch/detectron2,35030,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/detectron2
+582,MonitorControl,https://github.com/MonitorControl/MonitorControl,35013,app,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/monitorcontrol
+583,Claude Code Templates,https://github.com/davila7/claude-code-templates,34995,app,yes,2025-07-04,,2025-07-04,,,,,,,,,2025-07-07,,,buy_me_a_coffee; github,https://qmetrics.net/claude-code-templates
+584,balenaEtcher,https://github.com/balena-io/etcher,34884,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/etcher
+585,Another Redis Desktop Manager,https://github.com/qishibo/AnotherRedisDesktopManager,34869,app,no,,,,,,,,,,,,,,,custom; github; open_collective,https://qmetrics.net/another-redis-desktop-manager
+586,Project V,https://github.com/v2fly/v2ray-core,34852,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/v2ray-core-v2fly
+587,AionUi,https://github.com/iOfficeAI/AionUi,34841,app,yes,2026-01-19,2026-03-10,2026-01-29,,,2026-01-19,,,,,,,,,,https://qmetrics.net/aionui
+588,K3s,https://github.com/k3s-io/k3s,34763,service,no,,,,,,,,,,,,,,AGENTS.md,,https://qmetrics.net/k3s
+589,Fincept Terminal,https://github.com/Fincept-Corporation/FinceptTerminal,34740,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/fincept-terminal
+590,fish shell,https://github.com/fish-shell/fish-shell,34733,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/fish-shell
+591,CLIP,https://github.com/openai/CLIP,34727,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/clip
+592,Selenium,https://github.com/SeleniumHQ/selenium,34658,framework,yes,2026-01-19,2026-01-19,2026-01-19,2026-01-19,,,,,,,,,,,,https://qmetrics.net/selenium
+593,WSL,https://github.com/microsoft/WSL,34620,framework,yes,2025-08-07,,,2025-08-07,,,,,,,,,,,,https://qmetrics.net/wsl
+594,XiaoZhi AI,https://github.com/78/xiaozhi-esp32,34586,app,yes,2026-07-18,2026-07-18,,,,,,,,,,,,,,https://qmetrics.net/xiaozhi-ai
+595,ExplorerPatcher,https://github.com/valinet/ExplorerPatcher,34560,app,no,,,,,,,,,,,,,,,custom; github,https://qmetrics.net/explorerpatcher
+596,NGINX,https://github.com/nginx/nginx,34496,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/nginx
+597,VSCodium,https://github.com/VSCodium/vscodium,34496,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/vscodium
+598,shadPS4,https://github.com/shadps4-emu/shadPS4,34495,app,yes,2026-10-04,2026-10-04,,,,,,,,,,,,,ko_fi,https://qmetrics.net/shadps4
+599,Apache Kafka,https://github.com/apache/kafka,34478,service,yes,2026-06-12,2026-06-12,,,,,,,,,,,,,,https://qmetrics.net/kafka
+600,Frontend Slides,https://github.com/zarazhangrui/frontend-slides,34442,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/frontend-slides
+601,ZXing,https://github.com/zxing/zxing,34396,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/zxing
+602,React Three Fiber,https://github.com/pmndrs/react-three-fiber,34352,library,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/react-three-fiber
+603,Poetry,https://github.com/python-poetry/poetry,34303,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/poetry
+604,Pear Desktop,https://github.com/pear-devs/pear-desktop,34234,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/pear-desktop
+605,SWC,https://github.com/swc-project/swc,34225,library,yes,2025-08-21,2025-08-21,2025-10-27,,,,2026-05-14,,,,,2026-05-31,,,github; open_collective,https://qmetrics.net/swc
+606,tinygrad,https://github.com/tinygrad/tinygrad,34216,framework,yes,2025-05-20,2025-05-20,,,,,,,,,,,,,,https://qmetrics.net/tinygrad
+607,spaCy,https://github.com/explosion/spaCy,34144,library,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/spacy
+608,SerenityOS,https://github.com/SerenityOS/serenity,34081,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/serenity
+609,clipboard.js,https://github.com/zenorocha/clipboard.js,34066,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/clipboard-js
+610,Homepage,https://github.com/gethomepage/homepage,34063,service,yes,2026-11-08,2026-11-08,,,,,,,,,,,,,github; open_collective; patreon,https://qmetrics.net/homepage
+611,Tokio,https://github.com/tokio-rs/tokio,34043,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/tokio
+612,YesPlayMusic,https://github.com/qier222/YesPlayMusic,34034,app,yes,2026-11-23,2026-11-23,,,,,,,,,,,,,github,https://qmetrics.net/yesplaymusic
+613,Infisical,https://github.com/Infisical/infisical,34026,service,yes,2026-03-10,2026-06-19,2026-03-10,,,,,,,,,,,,,https://qmetrics.net/infisical
+614,OfficeCLI,https://github.com/iOfficeAI/OfficeCLI,34025,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/officecli
+615,Carbon Language,https://github.com/carbon-language/carbon-lang,34013,framework,yes,2026-03-26,2026-03-26,,,,,,,,,,,,,,https://qmetrics.net/carbon-language
+616,Cognee,https://github.com/topoteretes/cognee,33988,service,yes,2025-10-26,2025-10-26,2026-01-11,,,,,,,,,,,,,https://qmetrics.net/cognee
+617,Vue Vben Admin,https://github.com/vbenjs/vue-vben-admin,33936,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/vue-vben-admin
+618,Telegram Desktop,https://github.com/telegramdesktop/tdesktop,33885,app,yes,2026-02-01,2026-02-06,2026-02-01,,,,,,,,,,,,,https://qmetrics.net/telegram-desktop
+619,Netron,https://github.com/lutzroeder/netron,33793,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/netron
+620,Onyx,https://github.com/onyx-dot-app/onyx,33780,service,yes,2025-09-15,2025-09-15,2025-09-15,,,,2026-10-05,,,,,2026-05-13,yes,,,https://qmetrics.net/onyx
+621,ZeroClaw,https://github.com/zeroclaw-labs/zeroclaw,33764,app,yes,2026-02-15,2026-02-15,2026-02-17,,,,,,,,,,,,,https://qmetrics.net/zeroclaw
+622,Nuclei,https://github.com/projectdiscovery/nuclei,33764,app,yes,2025-08-25,,2025-08-25,,,,,,,,,,,,,https://qmetrics.net/nuclei
+623,NumPy,https://github.com/numpy/numpy,33646,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/numpy
+624,Nacos,https://github.com/alibaba/nacos,33570,service,yes,2026-04-02,2026-04-02,2026-04-02,,,,,,,,,,,,,https://qmetrics.net/nacos
+625,Graphiti,https://github.com/getzep/graphiti,33526,framework,yes,2025-06-27,2025-09-25,2025-06-27,2026-09-28,,,,,,,,,,,,https://qmetrics.net/graphiti
+626,Podman,https://github.com/podman-container-tools/podman,33512,app,yes,2025-12-09,2025-12-09,,,,,,,,,,,,,,https://qmetrics.net/podman
+627,Remix,https://github.com/remix-run/remix,33492,framework,yes,2025-07-15,2025-10-13,2025-07-15,,,,2026-05-04,,,,,,,,,https://qmetrics.net/remix
+628,Anoma,https://github.com/anoma/anoma,33487,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/anoma
+629,Anki,https://github.com/ankitects/anki,33484,app,yes,2025-05-15,2026-06-03,2025-06-19,,2025-05-15,,,,,,,,,,,https://qmetrics.net/anki
+630,Meetily,https://github.com/Zackriya-Solutions/meetily,33482,app,yes,2025-10-03,2026-11-04,2025-10-03,,,,,,,,,,,,,https://qmetrics.net/meetily
+631,go-zero,https://github.com/zeromicro/go-zero,33466,framework,yes,2025-09-20,,,2025-09-20,,,,,,,,,,,github,https://qmetrics.net/go-zero
+632,Hono,https://github.com/honojs/hono,33463,framework,no,,,,,,,,,,,,,,,github,https://qmetrics.net/hono
+633,9Router,https://github.com/decolua/9router,33421,service,yes,2026-07-05,,2026-07-05,,,,,,,,,,,AGENTS.md,,https://qmetrics.net/9router
+634,Certbot,https://github.com/certbot/certbot,33385,app,yes,2026-11-24,2026-11-24,,,,,,,,,,,,,custom,https://qmetrics.net/certbot
+635,OpenCLI,https://github.com/jackwener/OpenCLI,33347,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/opencli
+636,QtScrcpy,https://github.com/barry-ran/QtScrcpy,33280,app,no,,,,,,,,,,,,,,,custom; github; open_collective,https://qmetrics.net/qtscrcpy
+637,WxJava,https://github.com/binarywang/WxJava,33239,library,yes,2025-08-08,2026-06-03,,2025-08-08,,,,,,,,,,,custom; github,https://qmetrics.net/wxjava
+638,code-review-graph,https://github.com/tirth8205/code-review-graph,33161,app,yes,2026-03-20,2026-04-09,2026-03-20,2026-05-07,,2026-04-17,,,,,,2026-02-26,,,,https://qmetrics.net/code-review-graph
+639,DBX,https://github.com/t8y2/dbx,33153,app,no,,,,,,,,,,,,,,,custom; ko_fi,https://qmetrics.net/dbx
+640,ScrapeGraphAI,https://github.com/ScrapeGraphAI/Scrapegraph-ai,33136,library,yes,2026-08-19,2026-08-19,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/scrapegraph-ai
+641,delta,https://github.com/dandavison/delta,33109,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/delta
+642,Atuin,https://github.com/atuinsh/atuin,33021,app,yes,2026-01-09,2026-01-09,2026-04-14,,,,,,,,,,,,github,https://qmetrics.net/atuin
+643,Immutable.js,https://github.com/immutable-js/immutable-js,33016,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/immutable-js
+644,Echo,https://github.com/labstack/echo,32977,framework,yes,2025-09-16,,2025-09-16,,,,,,,,,,,,github,https://qmetrics.net/echo
+645,Floating UI,https://github.com/floating-ui/floating-ui,32951,library,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/floating-ui
+646,sharp,https://github.com/lovell/sharp,32922,library,no,,,,,,,,,,,,,,,github; open_collective; thanks_dev,https://qmetrics.net/sharp
+647,gulp.js,https://github.com/gulpjs/gulp,32902,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/gulp
+648,Jujutsu,https://github.com/jj-vcs/jj,32882,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/jujutsu
+649,Yew,https://github.com/yewstack/yew,32873,framework,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/yew
+650,ShadowsocksX-NG2,https://github.com/shadowsocks/ShadowsocksX-NG,32865,app,yes,2026-09-19,2026-09-19,,,,,2026-10-06,,,,,,,,,https://qmetrics.net/shadowsocksx-ng2
+651,SigNoz,https://github.com/SigNoz/signoz,32844,service,yes,2026-05-07,,2026-05-07,,,,,,,,,,,AGENTS.md,,https://qmetrics.net/signoz
+652,AIHawk,https://github.com/feder-cr/Jobs_Applier_AI_Agent,32843,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/aihawk
+653,egui,https://github.com/emilk/egui,32818,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/egui
+654,Google Workspace CLI,https://github.com/googleworkspace/cli,32757,app,yes,2026-03-03,2026-03-03,2026-03-05,,,2026-03-05,,,,,,,,,,https://qmetrics.net/google-workspace-cli
+655,Filament,https://github.com/filamentphp/filament,32714,framework,yes,2026-01-04,2026-08-29,2026-01-04,,,,,,,,,,,,github,https://qmetrics.net/filament
+656,MoneyPrinter V2,https://github.com/FujiwaraChoki/MoneyPrinterV2,32713,app,yes,2026-03-01,2026-03-01,2026-03-01,,,,,,,,,,,,github,https://qmetrics.net/moneyprinterv2
+657,Univer,https://github.com/dream-num/univer,32637,library,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/univer
+658,Refined GitHub,https://github.com/refined-github/refined-github,32631,app,yes,2026-05-08,,2026-05-16,2026-05-08,,,,,,,,,yes,,github,https://qmetrics.net/refined-github
+659,Conductor,https://github.com/conductor-oss/conductor,32580,service,yes,2026-02-02,2026-02-02,2026-04-06,,,,,,,,,,,,,https://qmetrics.net/conductor
+660,Grafana k6,https://github.com/grafana/k6,32542,app,yes,2025-08-22,2026-02-10,2025-08-22,,,,,,,,,,yes,,,https://qmetrics.net/k6
+661,Deskflow,https://github.com/deskflow/deskflow,32524,app,yes,2026-11-10,2026-11-10,,,,,,,,,,,,,,https://qmetrics.net/deskflow
+662,Floci,https://github.com/floci-io/floci,32512,service,yes,2026-03-29,2026-06-08,,2026-03-29,,,,,,,,,,,,https://qmetrics.net/floci
+663,SWR,https://github.com/vercel/swr,32498,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/swr
+664,Beego,https://github.com/beego/beego,32484,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/beego
+665,RocksDB,https://github.com/meta/rocksdb,32478,library,yes,2026-02-03,2026-04-14,2026-02-03,,,,,,,,,,,,,https://qmetrics.net/rocksdb
+666,DevToys,https://github.com/DevToys-app/DevToys,32410,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/devtoys
+667,OpenAI Python,https://github.com/openai/openai-python,32363,library,yes,2026-07-24,2026-07-24,,,,,,,,,,,,,,https://qmetrics.net/openai-python
+668,minikube,https://github.com/kubernetes/minikube,32304,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/minikube
+669,NautilusTrader,https://github.com/nautechsystems/nautilus_trader,32296,framework,yes,2026-08-09,2026-08-09,2026-08-09,,,,,,,,,,,,,https://qmetrics.net/nautilus-trader
+670,iced,https://github.com/iced-rs/iced,32275,framework,no,,,,,,,,,,,,,,,github; ko_fi,https://qmetrics.net/iced
+671,Dokku,https://github.com/dokku/dokku,32270,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/dokku
+672,OpenMausBot,https://github.com/milind-soni/OpenMausBot,32222,app,yes,2026-08-21,2026-08-31,2026-08-21,,,,,,,,,,,,github,https://qmetrics.net/openmausbot
+673,supermemory,https://github.com/supermemoryai/supermemory,32198,service,yes,2025-08-17,2026-10-28,2025-08-17,,,,,,,,,,,,,https://qmetrics.net/supermemory
+674,JumpServer,https://github.com/jumpserver/jumpserver,32130,service,yes,2026-12-07,2026-12-07,,,,,,,,,,,,,,https://qmetrics.net/jumpserver
+675,GraphQL Engine,https://github.com/hasura/graphql-engine,32121,service,yes,2026-05-18,2026-10-10,2026-05-18,,,,,,,,,,,,,https://qmetrics.net/graphql-engine
+676,Mantine,https://github.com/mantinedev/mantine,32110,library,yes,2026-01-11,2026-03-12,2026-01-11,,,,,,,,,,,,open_collective,https://qmetrics.net/mantine
+677,Colima,https://github.com/abiosoft/colima,32040,app,no,,,,,,,,,,,,,,,github; patreon,https://qmetrics.net/colima
+678,Editor.js,https://github.com/codex-team/editor.js,32019,library,no,,,,,,,,,,,,,,,custom; open_collective; patreon,https://qmetrics.net/editor-js
+679,Deep Agents,https://github.com/langchain-ai/deepagents,31989,framework,yes,2026-01-31,2026-01-31,,,,,,,,,,2026-01-31,,,,https://qmetrics.net/deep-agents
+680,Linera,https://github.com/linera-io/linera-protocol,31976,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/linera
+681,Avalonia,https://github.com/AvaloniaUI/Avalonia,31931,framework,yes,2026-03-31,,,2026-03-31,,,,,,,,,,,github; open_collective,https://qmetrics.net/avalonia
+682,Flameshot,https://github.com/flameshot-org/flameshot,31899,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/flameshot
+683,Lux,https://github.com/iawia002/lux,31875,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/lux
+684,InfluxDB,https://github.com/influxdata/influxdb,31863,service,yes,2025-08-07,,2025-08-07,,,,,,,,,,,,,https://qmetrics.net/influxdb
+685,KOReader,https://github.com/koreader/koreader,31804,app,no,,,,,,,,,,,,,,,liberapay,https://qmetrics.net/koreader
+686,Gitleaks,https://github.com/gitleaks/gitleaks,31778,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/gitleaks
+687,Slate,https://github.com/ianstormtaylor/slate,31758,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/slate
+688,NetBird,https://github.com/netbirdio/netbird,31752,service,yes,2026-07-31,2026-07-31,2026-07-31,,,,,,,,,,,,github,https://qmetrics.net/netbird
+689,RxJS,https://github.com/ReactiveX/rxjs,31737,library,yes,2026-08-01,2026-08-01,,,,,,,,,,,,,,https://qmetrics.net/rxjs
+690,OpenSSL,https://github.com/openssl/openssl,31712,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/openssl
+691,docsify,https://github.com/docsifyjs/docsify,31632,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/docsify
+692,Seal,https://github.com/JunkFood02/Seal,31600,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/seal
+693,Hosts,https://github.com/StevenBlack/hosts,31599,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/hosts
+694,Composio,https://github.com/ComposioHQ/composio,31589,library,yes,2025-06-26,2026-02-24,2025-06-26,,,,,,,,,,,,,https://qmetrics.net/composio
+695,Fabric.js,https://github.com/fabricjs/fabric.js,31584,library,yes,2026-03-15,2026-03-15,,,,,,,,,,,,Claude Code,github,https://qmetrics.net/fabric-js
+696,PyTorch Lightning,https://github.com/Lightning-AI/pytorch-lightning,31515,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/pytorch-lightning
+697,TencentDB Agent Memory,https://github.com/TencentCloud/TencentDB-Agent-Memory,31497,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/tencentdb-agent-memory
+698,WebTorrent,https://github.com/webtorrent/webtorrent,31492,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/webtorrent
+699,Turborepo,https://github.com/vercel/turborepo,31474,framework,yes,2026-01-06,2026-01-06,,,,,,,,,,,,,,https://qmetrics.net/turborepo
+700,Symfony,https://github.com/symfony/symfony,31468,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/symfony
+701,HeroUI,https://github.com/heroui-inc/heroui,31426,library,yes,2025-07-12,2026-05-01,2025-07-12,,,,,,,,,,,,open_collective,https://qmetrics.net/heroui
+702,Anatomy,https://github.com/wheresryan22/anatomy,31422,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/anatomy
+703,tqdm,https://github.com/tqdm/tqdm,31402,library,no,,,,,,,,,,,,,,,custom; github; thanks_dev; tidelift,https://qmetrics.net/tqdm
+704,Lighthouse,https://github.com/GoogleChrome/lighthouse,31366,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/lighthouse
+705,Qwen Code,https://github.com/QwenLM/qwen-code,31357,app,yes,2026-03-20,2026-03-20,2026-06-15,,,,,,,,,,,,,https://qmetrics.net/qwen-code
+706,jsPDF,https://github.com/parallax/jsPDF,31319,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/jspdf
+707,Guizang PPT Skill,https://github.com/op7418/guizang-ppt-skill,31291,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/guizang-ppt-skill
+708,NanoClaw,https://github.com/nanocoai/nanoclaw,31275,service,yes,2026-01-31,2026-06-18,2026-01-31,,,,,,,,,2026-01-31,,,,https://qmetrics.net/nanoclaw
+709,LibrePods,https://github.com/librepods-org/librepods,31261,app,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/librepods
+710,Karakeep,https://github.com/karakeep-app/karakeep,31238,service,yes,2025-07-04,2025-07-04,2025-07-04,,,2025-07-04,,,,,,,yes,,buy_me_a_coffee; github,https://qmetrics.net/karakeep
+711,OpenAI Agents SDK,https://github.com/openai/openai-agents-python,31222,framework,yes,2025-05-18,2025-05-18,2025-06-24,,,,,,,,,,yes,,,https://qmetrics.net/openai-agents-sdk
+712,Sortable,https://github.com/SortableJS/Sortable,31210,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/sortable
+713,OpenTofu,https://github.com/opentofu/opentofu,31197,app,yes,2026-06-25,2026-06-25,,,,,,,,,,,,,,https://qmetrics.net/opentofu
+714,GPT Researcher,https://github.com/assafelovic/gpt-researcher,31167,service,yes,2025-01-09,,2026-01-29,,2025-01-09,,,,,,,2026-04-05,,,,https://qmetrics.net/gpt-researcher
+715,Uppy,https://github.com/transloadit/uppy,31110,library,yes,2025-05-22,2026-10-06,,,2025-05-22,,,,,,,,,,,https://qmetrics.net/uppy
+716,Calculator,https://github.com/microsoft/calculator,31100,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/calculator
+717,Better Auth,https://github.com/better-auth/better-auth,31087,framework,yes,2026-01-14,2026-05-24,2026-01-14,,,,,,,,,,yes,,github,https://qmetrics.net/better-auth
+718,Ente,https://github.com/ente/ente,31057,service,no,,,,,,,,,,,,,,AGENTS.md,github,https://qmetrics.net/ente
+719,agentmemory,https://github.com/rohitg00/agentmemory,30911,service,yes,2026-04-04,2026-04-04,,,,,,,,,,,,,github,https://qmetrics.net/agentmemory
+720,wttr.in,https://github.com/chubin/wttr.in,30892,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/wttr-in
+721,Actual,https://github.com/actualbudget/actual,30845,app,yes,2025-06-14,2025-10-17,2026-03-04,2026-03-08,2025-06-14,,2026-06-08,,,,,,,,github; open_collective,https://qmetrics.net/actual
+722,Helm,https://github.com/helm/helm,30836,app,yes,2025-11-08,2025-11-08,,,,,,,,,,,,,,https://qmetrics.net/helm
+723,XXL-JOB,https://github.com/xuxueli/xxl-job,30711,service,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/xxl-job
+724,XState,https://github.com/statelyai/xstate,30645,library,yes,2026-02-16,2026-02-16,2026-02-16,,,,,,,,,,yes,,github; open_collective,https://qmetrics.net/xstate
+725,CloudflareSpeedTest,https://github.com/XIU2/CloudflareSpeedTest,30611,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/cloudflarespeedtest
+726,Layui,https://github.com/layui/layui,30603,library,yes,2026-03-22,,,2026-03-22,,,,,,,,,,,open_collective,https://qmetrics.net/layui
+727,KeePassXC,https://github.com/keepassxreboot/keepassxc,30575,app,yes,2025-06-19,,,2025-06-19,,,,,,,,,,,custom; github; liberapay; open_collective; patreon,https://qmetrics.net/keepassxc
+728,Cheerio,https://github.com/cheeriojs/cheerio,30573,library,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/cheerio
+729,OpenSEO,https://github.com/every-app/open-seo,30560,service,yes,2026-06-12,2026-07-10,2026-06-12,,,,,,,,,,,,,https://qmetrics.net/open-seo
+730,Algo,https://github.com/trailofbits/algo,30509,app,yes,2025-08-03,,2025-08-03,,,,,,,,,,,,patreon,https://qmetrics.net/algo
+731,Kestra,https://github.com/kestra-io/kestra,30499,service,yes,2025-08-25,2025-08-25,2026-03-18,,,,,,,,,,,,,https://qmetrics.net/kestra
+732,OpenDataLoader PDF,https://github.com/opendataloader-project/opendataloader-pdf,30453,library,yes,2025-12-23,2026-10-13,2025-12-23,,,,,,,,,,,,,https://qmetrics.net/opendataloader-pdf
+733,watermarks-remover,https://github.com/guillaumemeyer/watermarks-remover,30441,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/watermarks-remover
+734,Jitsi Meet,https://github.com/jitsi/jitsi-meet,30414,service,yes,2025-09-25,,2025-09-25,,,,,,,,,,,,,https://qmetrics.net/jitsi-meet
+735,Sequelize,https://github.com/sequelize/sequelize,30358,library,yes,2025-07-29,,,2025-07-29,,,,,,,,,,,github; open_collective,https://qmetrics.net/sequelize
+736,Sim,https://github.com/simstudioai/sim,30313,service,yes,2025-12-10,2026-03-25,2025-12-10,,2025-12-10,,,,,,,,,,,https://qmetrics.net/sim
+737,Django REST framework,https://github.com/encode/django-rest-framework,30268,framework,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/django-rest-framework
+738,EasyOCR,https://github.com/JaidedAI/EasyOCR,30223,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/easyocr
+739,Hutool,https://github.com/chinabugotech/hutool,30209,library,no,,,,,,,,,,,,,,,custom; github,https://qmetrics.net/hutool
+740,Ice,https://github.com/jordanbaird/Ice,30207,app,no,,,,,,,,,,,,,,,buy_me_a_coffee; github,https://qmetrics.net/ice
+741,Micro,https://github.com/micro-editor/micro,30185,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/micro
+742,Harbor,https://github.com/goharbor/harbor,30176,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/harbor
+743,Mastra,https://github.com/mastra-ai/mastra,30172,framework,yes,2025-06-23,2026-02-19,2025-06-23,2025-09-09,2025-09-05,,,,,,,2025-03-18,,,,https://qmetrics.net/mastra
+744,Mindustry,https://github.com/Anuken/Mindustry,30127,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/mindustry
+745,Plausible Analytics,https://github.com/plausible/analytics,30099,service,no,,,,,,,,,,,,,,,github,https://qmetrics.net/plausible
+746,TruffleHog,https://github.com/trufflesecurity/trufflehog,30055,app,yes,2026-04-15,,2026-04-15,,,,2026-04-15,,,,,,,,,https://qmetrics.net/trufflehog
+747,GDevelop,https://github.com/4ian/GDevelop,29992,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/gdevelop
+748,spdlog,https://github.com/gabime/spdlog,29992,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/spdlog
+749,Pydantic,https://github.com/pydantic/pydantic,29987,library,yes,2026-10-26,2026-10-26,,,,,,,,,,,,,github,https://qmetrics.net/pydantic
+750,Open-Sora,https://github.com/hpcaitech/Open-Sora,29982,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/open-sora
+751,Plyr,https://github.com/sampotts/plyr,29961,library,yes,2026-09-16,2026-10-06,2026-09-16,,,,,,,,,,,,github,https://qmetrics.net/plyr
+752,Authelia,https://github.com/authelia/authelia,29929,service,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/authelia
+753,WezTerm,https://github.com/wezterm/wezterm,29925,app,no,,,,,,,,,,,,,,,github; ko_fi; liberapay; patreon,https://qmetrics.net/wezterm
+754,Repomix,https://github.com/yamadashy/repomix,29888,app,yes,2025-01-01,2025-09-12,2025-03-01,2025-01-01,2025-07-15,,,,,,2025-07-15,,yes,,github,https://qmetrics.net/repomix
+755,Chroma,https://github.com/chroma-core/chroma,29877,service,yes,2026-05-01,2026-05-01,2026-05-01,,,,,,,,,,,,,https://qmetrics.net/chroma
+756,Gopeed,https://github.com/GopeedLab/gopeed,29859,app,no,,,,,,,,,,,,,,AGENTS.md,custom,https://qmetrics.net/gopeed
+757,Apollo,https://github.com/apolloconfig/apollo,29819,service,yes,2026-02-03,2026-02-03,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/apollo
+758,PageAgent,https://github.com/alibaba/page-agent,29810,library,yes,2025-09-29,2025-10-11,2025-09-29,,,,,,,,,,,,,https://qmetrics.net/page-agent
+759,Signal Android,https://github.com/signalapp/Signal-Android,29792,app,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/signal-android
+760,MusicFree,https://github.com/maotoumao/MusicFree,29753,app,yes,2026-11-28,2026-12-04,2026-12-04,2026-11-28,,,,,,,,,,,,https://qmetrics.net/musicfree
+761,Grafana Loki,https://github.com/grafana/loki,29658,service,yes,2026-01-30,2026-01-30,2026-01-30,,,,,,,,,,,,,https://qmetrics.net/grafana-loki
+762,python-telegram-bot,https://github.com/python-telegram-bot/python-telegram-bot,29651,framework,yes,2025-08-08,,,2025-08-08,,,,,,,,,,,,https://qmetrics.net/python-telegram-bot
+763,SkillSpector,https://github.com/NVIDIA/SkillSpector,29647,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/skillspector
+764,Beads,https://github.com/gastownhall/beads,29628,app,yes,2025-10-12,2025-10-15,2025-10-12,2025-11-22,,,,,,,,,yes,,,https://qmetrics.net/beads
+765,Composer,https://github.com/composer/composer,29596,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/composer
+766,Resume Matcher,https://github.com/srbhr/Resume-Matcher,29594,service,yes,2025-10-27,2025-10-27,2026-10-15,,,,,,,,,,,,custom; github,https://qmetrics.net/resume-matcher
+767,hyperfine,https://github.com/sharkdp/hyperfine,29568,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/hyperfine
+768,SmsForwarder,https://github.com/pppscn/SmsForwarder,29566,app,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/smsforwarder
+769,niri,https://github.com/niri-wm/niri,29554,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/niri
+770,SRS,https://github.com/ossrs/srs,29507,service,yes,2026-03-05,,2026-03-05,,,,,,,,2026-03-22,,,AGENTS.md,open_collective,https://qmetrics.net/srs
+771,Nx,https://github.com/nrwl/nx,29497,framework,yes,2025-05-30,2025-09-20,2025-05-30,,2026-01-27,2025-09-20,2026-10-06,,,,,,,,,https://qmetrics.net/nx
+772,Wiki.js,https://github.com/requarks/wiki,29492,service,yes,2026-07-25,,2026-07-25,,,,,,,,,,,,github; open_collective; patreon,https://qmetrics.net/wiki
+773,LeRobot,https://github.com/huggingface/lerobot,29434,library,yes,2026-04-09,2026-04-09,2026-04-09,,,,,,,,,,yes,,,https://qmetrics.net/lerobot
+774,react-spring,https://github.com/pmndrs/react-spring,29384,library,yes,2026-05-21,,2026-05-21,,,,,,,,,,,,github; open_collective,https://qmetrics.net/react-spring
+775,Claude HUD,https://github.com/jarrodwatts/claude-hud,29378,library,yes,2026-01-02,,2026-01-02,,,,,,,,,,,,,https://qmetrics.net/claude-hud
+776,Envoy,https://github.com/envoyproxy/envoy,29375,service,yes,2026-03-04,2026-06-24,,2026-11-20,,2026-03-04,,,,,,,,,,https://qmetrics.net/envoy
+777,Celery,https://github.com/celery/celery,29366,library,yes,2025-08-26,,,2025-08-26,,,,,,,,,,,github; open_collective; tidelift,https://qmetrics.net/celery
+778,InvokeAI,https://github.com/invoke-ai/InvokeAI,29347,service,yes,2026-09-05,2026-09-05,,,,,,,,,,,,,github,https://qmetrics.net/invokeai
+779,Hey.xyz,https://github.com/slymnoyann/hey.xyz,29319,service,yes,2025-03-18,2025-06-06,,,2025-03-18,,,,,,,,,,,https://qmetrics.net/hey-xyz
+780,AiToEarn,https://github.com/yikart/AiToEarn,29294,service,yes,2026-03-26,2026-05-11,2026-03-26,,,,,,,,,,,,,https://qmetrics.net/aitoearn
+781,create-t3-app,https://github.com/t3-oss/create-t3-app,29262,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/create-t3-app
+782,MLflow,https://github.com/mlflow/mlflow,29218,service,yes,2025-08-25,2026-05-22,2025-08-25,2025-12-05,,,,,,,,,,,,https://qmetrics.net/mlflow
+783,ArchiveBox,https://github.com/ArchiveBox/ArchiveBox,29212,service,yes,2026-06-10,2026-06-10,,,,,,,,,,,,,custom; github,https://qmetrics.net/archivebox
+784,Koodo Reader,https://github.com/koodo-reader/koodo-reader,29158,app,yes,2026-05-19,2026-10-18,,2026-05-19,,,,,,,,,,,,https://qmetrics.net/koodo-reader
+785,Spring Cloud Alibaba,https://github.com/alibaba/spring-cloud-alibaba,29148,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/spring-cloud-alibaba
+786,GitBook,https://github.com/GitbookIO/gitbook,29122,service,yes,2026-02-24,2026-02-24,2026-03-31,,,,2026-09-22,,,,,,,,,https://qmetrics.net/gitbook
+787,Swagger UI,https://github.com/swagger-api/swagger-ui,29115,library,yes,2026-01-22,,2026-01-22,,,,,,,,,,,,,https://qmetrics.net/swagger-ui
+788,Reflex,https://github.com/reflex-dev/reflex,29090,framework,yes,2026-04-16,2026-04-16,2026-04-16,,,,,,,,,,yes,,,https://qmetrics.net/reflex
+789,Cloudreve,https://github.com/cloudreve/cloudreve,29078,service,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/cloudreve
+790,XGBoost,https://github.com/dmlc/xgboost,29072,library,no,,,,,,,,,,,,,,,custom; open_collective,https://qmetrics.net/xgboost
+791,Immer,https://github.com/immerjs/immer,29000,library,no,,,,,,,,,,,,,,,custom; open_collective; patreon,https://qmetrics.net/immer
+792,PostCSS,https://github.com/postcss/postcss,28980,library,no,,,,,,,,,,,,,,,github; open_collective; tidelift,https://qmetrics.net/postcss
+793,FastMCP,https://github.com/PrefectHQ/fastmcp,28979,framework,yes,2025-05-17,2025-05-17,2025-06-19,,,,,,,,,,yes,,,https://qmetrics.net/fastmcp
+794,FingerprintJS,https://github.com/fingerprintjs/fingerprintjs,28971,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/fingerprintjs
+795,agent-desktop,https://github.com/vercel-labs/agent-desktop,28957,app,yes,2026-10-28,2026-10-28,,,,,,,,,,,,,,https://qmetrics.net/agent-desktop
+796,Redash,https://github.com/getredash/redash,28924,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/redash
+797,GoodbyeDPI,https://github.com/ValdikSS/GoodbyeDPI,28921,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/goodbyedpi
+798,Fyne,https://github.com/fyne-io/fyne,28913,framework,no,,,,,,,,,,,,,,,github,https://qmetrics.net/fyne
+799,Semantic Kernel,https://github.com/microsoft/semantic-kernel,28875,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/semantic-kernel
+800,Label Studio,https://github.com/HumanSignal/label-studio,28869,service,yes,2025-04-15,,,,2025-04-15,,,,,,,,,,,https://qmetrics.net/label-studio
+801,Headless UI,https://github.com/tailwindlabs/headlessui,28863,library,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/headlessui
+802,TanStack Table,https://github.com/TanStack/table,28794,library,yes,2026-08-25,2026-08-25,,,,,,,,,,,,,github,https://qmetrics.net/table-tanstack
+803,PM Skills,https://github.com/phuryn/pm-skills,28743,framework,yes,2026-06-04,2026-06-04,2026-06-04,,,,,,,,,,,,,https://qmetrics.net/pm-skills
+804,text-to-cad,https://github.com/earthtojake/text-to-cad,28697,library,yes,2026-04-22,2026-04-22,,,,,,,,,,,,,github; ko_fi,https://qmetrics.net/text-to-cad
+805,NvChad,https://github.com/NvChad/NvChad,28583,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/nvchad
+806,Zstandard,https://github.com/meta/zstd,28567,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/zstandard
+807,Spleeter,https://github.com/deezer/spleeter,28564,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/spleeter
+808,Planning with Files,https://github.com/OthmanAdi/planning-with-files,28553,framework,yes,2026-01-17,2026-05-01,,,,2026-01-22,2026-01-17,,,,2026-01-26,,,,github,https://qmetrics.net/planning-with-files
+809,AI SDK,https://github.com/vercel/ai,28541,library,yes,2026-01-05,2026-01-05,2026-01-22,,,,2026-07-08,,,,,,,,,https://qmetrics.net/ai-sdk
+810,Bagisto,https://github.com/bagisto/bagisto,28538,service,yes,2026-02-13,2026-02-13,2026-03-26,2026-02-26,,,,,,,,,,,open_collective,https://qmetrics.net/bagisto
+811,ungoogled-chromium,https://github.com/ungoogled-software/ungoogled-chromium,28500,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/ungoogled-chromium
+812,Taichi,https://github.com/taichi-dev/taichi,28497,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/taichi
+813,Glow,https://github.com/charmbracelet/glow,28493,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/glow
+814,Budibase,https://github.com/Budibase/budibase,28471,service,yes,2025-06-04,2025-08-08,2025-06-04,,,,2026-02-24,,,,,,,,,https://qmetrics.net/budibase
+815,Commander.js,https://github.com/tj/commander.js,28469,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/commander-js
+816,Pingora,https://github.com/cloudflare/pingora,28466,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/pingora
+817,baoyu-skills,https://github.com/JimLiu/baoyu-skills,28403,library,yes,2026-01-14,,2026-01-14,,,,,,,,,,,,,https://qmetrics.net/baoyu-skills
+818,Auth.js,https://github.com/nextauthjs/next-auth,28387,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/next-auth
+819,Promptfoo,https://github.com/promptfoo/promptfoo,28343,app,yes,2025-10-24,2025-10-24,2025-12-20,,,,,,,,,2025-07-28,,,github,https://qmetrics.net/promptfoo
+820,Locust,https://github.com/locustio/locust,28341,app,yes,2026-08-20,2026-08-20,,,,,,,,,,,,,,https://qmetrics.net/locust
+821,Kilo,https://github.com/Kilo-Org/kilocode,28306,app,yes,2025-07-15,2025-07-15,,,,,,,,,,,,,,https://qmetrics.net/kilo
+822,Onlook,https://github.com/onlook-dev/onlook,28304,app,yes,2025-06-04,2025-06-04,2025-08-01,,,,,,,,,,,,,https://qmetrics.net/onlook
+823,axum,https://github.com/tokio-rs/axum,28304,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/axum
+824,fastai,https://github.com/fastai/fastai,28294,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/fastai
+825,Watt Toolkit,https://github.com/BeyondDimension/SteamTools,28276,app,yes,2026-10-28,,,2026-10-28,,,,,,,,,,,custom; ko_fi; patreon,https://qmetrics.net/watt-toolkit
+826,Grok Build,https://github.com/xai-org/grok-build,28268,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/grok-build
+827,Python Fire,https://github.com/google/python-fire,28241,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/python-fire
+828,Graphite,https://github.com/GraphiteEditor/Graphite,28223,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/graphite
+829,MobX,https://github.com/mobxjs/mobx,28206,library,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/mobx
+830,Agentskills Agent Skills,https://github.com/agentskills/agentskills,28122,framework,yes,2025-12-18,2026-08-03,2025-12-18,,,,,,,,,,yes,,,https://qmetrics.net/agentskills
+831,Valkey,https://github.com/valkey-io/valkey,28121,service,yes,2026-01-20,2026-03-18,,2026-01-20,,,,,,,,,,,,https://qmetrics.net/valkey
+832,Async,https://github.com/caolan/async,28109,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/async
+833,Beszel,https://github.com/henrygd/beszel,28096,service,yes,2026-12-13,2026-12-13,,,,,,,,,,,,,buy_me_a_coffee,https://qmetrics.net/beszel
+834,ScreenToGif,https://github.com/NickeManarin/ScreenToGif,28076,app,no,,,,,,,,,,,,,,,custom; github; issuehunt; ko_fi; patreon,https://qmetrics.net/screentogif
+835,Backbone.js,https://github.com/jashkenas/backbone,28063,framework,no,,,,,,,,,,,,,,,github; patreon; tidelift,https://qmetrics.net/backbone
+836,React-Select,https://github.com/JedWatson/react-select,28001,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/react-select
+837,Paseo,https://github.com/getpaseo/paseo,27998,app,yes,2025-10-22,2025-10-22,2025-12-02,,,,,,,,,,,,github,https://qmetrics.net/paseo
+838,Recharts,https://github.com/recharts/recharts,27919,library,yes,2025-10-17,2025-10-17,,,,,,,,,,,,,open_collective,https://qmetrics.net/recharts
+839,Element Plus,https://github.com/element-plus/element-plus,27905,library,yes,2026-05-18,2026-05-18,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/element-plus
+840,Emscripten,https://github.com/emscripten-core/emscripten,27812,framework,yes,2026-10-19,,,,,2026-10-19,,,,,,,,,,https://qmetrics.net/emscripten
+841,Wox,https://github.com/Wox-launcher/Wox,27790,app,yes,2025-09-01,2025-09-01,,,,,,,,,,,,,,https://qmetrics.net/wox
+842,PostgREST,https://github.com/PostgREST/postgrest,27789,service,no,,,,,,,,,,,,,,,patreon,https://qmetrics.net/postgrest
+843,AgenticSeek,https://github.com/Fosowl/agenticSeek,27746,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/agenticseek
+844,wg-easy,https://github.com/wg-easy/wg-easy,27745,service,no,,,,,,,,,,,,,,,github,https://qmetrics.net/wg-easy
+845,UniGetUI,https://github.com/Devolutions/UniGetUI,27736,app,yes,2026-03-10,2026-03-10,2026-04-20,,,,,,,,,,yes,,,https://qmetrics.net/unigetui
+846,ego lite,https://github.com/citrolabs/ego-lite,27735,app,yes,2026-05-29,2026-05-29,2026-06-15,,,,2026-06-15,,,,,,,,,https://qmetrics.net/ego-lite
+847,ESLint,https://github.com/eslint/eslint,27713,app,yes,2026-09-09,2026-09-09,,,,,,,,,,,,,,https://qmetrics.net/eslint
+848,Material for MkDocs,https://github.com/squidfunk/mkdocs-material,27680,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/material-for-mkdocs
+849,vcpkg,https://github.com/microsoft/vcpkg,27671,app,yes,2026-08-19,2026-08-19,2026-08-19,,,,,,,,,,,,,https://qmetrics.net/vcpkg
+850,LibreTV,https://github.com/LibreSpark/LibreTV,27671,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/libretv
+851,fnm,https://github.com/Schniz/fnm,27636,app,yes,2026-04-17,2026-04-17,,,,,,,,,,,,,,https://qmetrics.net/fnm
+852,Apktool,https://github.com/iBotPeaches/Apktool,27591,app,no,,,,,,,,,,,,,,,custom; github,https://qmetrics.net/apktool
+853,PicGo,https://github.com/Molunerfinn/PicGo,27569,app,yes,2025-11-14,2025-11-14,,,,,,,,,,,,,github,https://qmetrics.net/picgo
+854,Clash Party,https://github.com/mihomo-party-org/clash-party,27561,app,yes,2026-08-12,2026-08-12,2026-08-12,,,,,,,,,,,,,https://qmetrics.net/clash-party
+855,SwitchHosts,https://github.com/oldj/SwitchHosts,27553,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/switchhosts
+856,Shields.io,https://github.com/badges/shields,27519,service,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/shields
+857,faster-whisper,https://github.com/SYSTRAN/faster-whisper,27489,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/faster-whisper
+858,Mongoose,https://github.com/Automattic/mongoose,27447,library,yes,2025-12-30,,,2025-12-30,,,,,,,,,,,github; open_collective; tidelift,https://qmetrics.net/mongoose
+859,OpenZeppelin Contracts,https://github.com/OpenZeppelin/openzeppelin-contracts,27394,library,yes,2026-06-30,,2026-06-30,,,,,,,,,,,,,https://qmetrics.net/openzeppelin-contracts
+860,libuv,https://github.com/libuv/libuv,27379,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/libuv
+861,Driver.js,https://github.com/nilbuild/driver.js,27372,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/driver-js
+862,ILSpy,https://github.com/icsharpcode/ILSpy,27329,app,yes,2026-09-21,2026-09-21,,,,,,,,,,,,,github,https://qmetrics.net/ilspy
+863,Readest,https://github.com/readest/readest,27319,app,no,,,,,,,,,,,,,,AGENTS.md; Claude Code,github,https://qmetrics.net/readest
+864,Underscore.js,https://github.com/jashkenas/underscore,27272,library,no,,,,,,,,,,,,,,,github; patreon; tidelift,https://qmetrics.net/underscore
+865,Vagrant,https://github.com/hashicorp/vagrant,27245,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/vagrant
+866,Typesense,https://github.com/typesense/typesense,27239,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/typesense
+867,Haystack,https://github.com/deepset-ai/haystack,27222,framework,yes,2026-03-20,2026-03-20,2026-03-20,,,,,,,,,,,,,https://qmetrics.net/haystack
+868,Concat,https://github.com/jub0t/Concat,27214,app,yes,2026-09-20,,2026-09-20,,,,,,,,,,,,,https://qmetrics.net/concat
+869,Dashy,https://github.com/lissy93/dashy,27206,service,no,,,,,,,,,,,,,,,custom; github,https://qmetrics.net/dashy
+870,Quasar,https://github.com/quasarframework/quasar,27198,framework,yes,2026-07-27,2026-07-27,2026-08-06,,,,,,,,,,,,github,https://qmetrics.net/quasar
+871,XERJ,https://github.com/xerj-org/xerj,27170,service,yes,2026-07-10,2026-07-10,,,,,,,,,,,,,custom,https://qmetrics.net/xerj
+872,Nixpkgs,https://github.com/NixOS/nixpkgs,27161,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/nixpkgs
+873,spotDL,https://github.com/spotDL/spotify-downloader,27156,app,no,,,,,,,,,,,,,,,github,https://qmetrics.net/spotdl
+874,Nano ID,https://github.com/ai/nanoid,27150,library,no,,,,,,,,,,,,,,,github; tidelift,https://qmetrics.net/nanoid
+875,Distilly,https://github.com/titanwings/distilly,27147,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/distilly
+876,Ace,https://github.com/ajaxorg/ace,27131,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/ace
+877,react-virtualized,https://github.com/bvaughn/react-virtualized,27072,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/react-virtualized
+878,Cmder,https://github.com/cmderdev/cmder,27025,app,yes,2026-11-08,2026-11-08,,2026-11-08,,,,,,,,,,,,https://qmetrics.net/cmder
+879,React Admin,https://github.com/marmelab/react-admin,27024,framework,yes,2026-03-30,,2026-03-30,,,,,,,,,,,,github; open_collective,https://qmetrics.net/react-admin
+880,OpenLogi,https://github.com/AprilNEA/OpenLogi,26976,app,yes,2026-07-13,2026-07-13,2026-07-13,,,,,,,,,,,,,https://qmetrics.net/openlogi
+881,Lottie for iOS,https://github.com/airbnb/lottie-ios,26972,library,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/lottie-for-ios
+882,A2A Protocol,https://github.com/a2aproject/A2A,26951,framework,yes,2025-09-09,,,,,2025-09-09,,,,,,,,,,https://qmetrics.net/a2a
+883,OpenAPI Generator,https://github.com/OpenAPITools/openapi-generator,26901,app,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/openapi-generator
+884,llamafile,https://github.com/mozilla-ai/llamafile,26890,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/llamafile
+885,discord.js,https://github.com/discordjs/discord.js,26854,library,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/discord-js
+886,Jenkins,https://github.com/jenkinsci/jenkins,26852,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/jenkins
+887,Elixir,https://github.com/elixir-lang/elixir,26781,framework,yes,2026-06-15,2026-06-15,,,,,,,,,,,,,,https://qmetrics.net/elixir
+888,WhisperX,https://github.com/m-bain/whisperX,26777,library,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/whisperx
+889,Open-AutoGLM,https://github.com/zai-org/Open-AutoGLM,26765,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/open-autoglm
+890,Crawlee,https://github.com/apify/crawlee,26762,library,yes,2026-03-19,,2026-03-19,,,,,,,,,,,,,https://qmetrics.net/crawlee
+891,calibre,https://github.com/kovidgoyal/calibre,26719,app,no,,,,,,,,,,,,,,,custom; github; liberapay; patreon,https://qmetrics.net/calibre
+892,Windows Package Manager,https://github.com/microsoft/winget-cli,26709,app,yes,2026-02-17,2026-08-12,,2026-02-17,,,,,,,,,,,,https://qmetrics.net/windows-package-manager
+893,FlatBuffers,https://github.com/google/flatbuffers,26692,library,yes,2026-12-12,2026-12-12,,,,2026-12-12,,,,,,,,,,https://qmetrics.net/flatbuffers
+894,Babylon.js,https://github.com/BabylonJS/Babylon.js,26665,library,yes,2026-02-24,,,2026-02-24,,,,,,,,,,,,https://qmetrics.net/babylon-js
+895,authentik,https://github.com/goauthentik/authentik,26662,service,yes,2026-06-24,2026-06-24,2026-06-24,,,,,,,,,,,,custom; github,https://qmetrics.net/authentik
+896,nodemon,https://github.com/remy/nodemon,26655,app,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/nodemon
+897,openGym,https://github.com/DuarteSantos8/openGym,26549,service,yes,2026-08-24,,2026-08-24,,,,,,,,,,,,buy_me_a_coffee; github; ko_fi,https://qmetrics.net/opengym
+898,Apache Flink,https://github.com/apache/flink,26524,service,yes,2026-04-20,2026-04-20,,,,,,,,,,,,,,https://qmetrics.net/flink
+899,Lucide,https://github.com/lucide-icons/lucide,26469,library,yes,2026-05-22,,,2026-05-22,,,,,,,,,,,github; open_collective; thanks_dev,https://qmetrics.net/lucide
+900,Difftastic,https://github.com/Wilfred/difftastic,26445,app,yes,2026-09-02,2026-09-02,2026-09-02,,,,,,,,,,yes,,,https://qmetrics.net/difftastic
+901,Zulip,https://github.com/zulip/zulip,26443,service,yes,2026-02-07,2026-09-07,2026-02-07,,,,,,,,,,,,github; open_collective; patreon,https://qmetrics.net/zulip
+902,Biome,https://github.com/biomejs/biome,26441,app,yes,2025-11-03,2025-11-03,,,,,,,,,,,,,,https://qmetrics.net/biome
+903,Rancher,https://github.com/rancher/rancher,26440,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/rancher
+904,Cap,https://github.com/CapSoftware/Cap,26393,app,yes,2025-08-20,2025-09-08,2025-08-20,,,,,,,,,,,,github,https://qmetrics.net/cap
+905,Invidious,https://github.com/iv-org/invidious,26378,service,no,,,,,,,,,,,,,,,custom,https://qmetrics.net/invidious
+906,Stagehand,https://github.com/browserbase/stagehand,26315,library,yes,2026-08-10,2026-08-10,,,,,,,,,,,,,,https://qmetrics.net/stagehand
+907,QuickLook,https://github.com/QL-Win/QuickLook,26278,app,yes,2026-12-01,2026-12-01,,,,,,,,,,,,,,https://qmetrics.net/quicklook
+908,Testify,https://github.com/stretchr/testify,26261,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/testify
+909,Dapr,https://github.com/dapr/dapr,26246,service,yes,2026-02-23,,,2026-02-23,,,,,,,,,,,,https://qmetrics.net/dapr
+910,Vapor,https://github.com/vapor/vapor,26228,framework,yes,2026-02-16,2026-02-16,,,,,,,,,,,,,,https://qmetrics.net/vapor
+911,masscan,https://github.com/robertdavidgraham/masscan,26223,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/masscan
+912,Bazel,https://github.com/bazelbuild/bazel,26209,app,yes,2025-12-05,2026-01-23,,,,2025-12-05,,,,,,,,,,https://qmetrics.net/bazel
+913,Pascal Editor,https://github.com/pascalorg/editor,26208,service,yes,2026-03-10,2026-03-10,2026-03-10,2026-05-11,,2026-05-11,,,,,,,yes,,github,https://qmetrics.net/pascal-editor
+914,Mihon,https://github.com/mihonapp/mihon,26175,app,yes,2026-11-09,2026-11-09,2026-11-09,,,,,,,,,,,,patreon,https://qmetrics.net/mihon
+915,yfinance,https://github.com/ranaroussi/yfinance,26163,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/yfinance
+916,D2,https://github.com/d2lang/d2,26154,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/d2
+917,Rembg,https://github.com/danielgatis/rembg,26151,library,no,,,,,,,,,,,,,,,custom; github,https://qmetrics.net/rembg
+918,{fmt},https://github.com/fmtlib/fmt,26090,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/fmt
+919,Activepieces,https://github.com/activepieces/activepieces,26073,service,yes,2025-12-13,2026-03-24,2026-03-10,,2025-12-13,,,,,,,2026-07-28,,,,https://qmetrics.net/activepieces
+920,ReDoc,https://github.com/Redocly/redoc,26061,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/redoc
+921,Kratos,https://github.com/go-kratos/kratos,26058,framework,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/kratos
+922,Google Skills,https://github.com/google/skills,26049,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/skills
+923,Monica,https://github.com/monicahq/monica,26027,service,yes,2026-08-07,,2026-08-07,,,,,,,,,2026-08-24,,,github; patreon,https://qmetrics.net/monica
+924,Cilium,https://github.com/cilium/cilium,26009,service,yes,2026-11-02,2026-11-02,,,,,,,,,,,,,,https://qmetrics.net/cilium
+925,Seata,https://github.com/apache/incubator-seata,26003,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/seata
+926,Pulumi,https://github.com/pulumi/pulumi,26002,app,yes,2026-03-10,2026-03-10,2026-03-17,,,,,,,,,,yes,,,https://qmetrics.net/pulumi
+927,kotaemon,https://github.com/Cinnamon/kotaemon,25967,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/kotaemon
+928,LSPosed,https://github.com/LSPosed/LSPosed,25963,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/lsposed
+929,SHAP,https://github.com/shap/shap,25925,library,yes,2026-02-20,,2026-02-20,,,,,,,,,,,,,https://qmetrics.net/shap
+930,Select2,https://github.com/select2/select2,25890,library,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/select2
+931,Spicetify,https://github.com/spicetify/cli,25886,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/spicetify
+932,React Native Elements,https://github.com/react-native-elements/react-native-elements,25876,library,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/react-native-elements
+933,YouCompleteMe,https://github.com/ycm-core/YouCompleteMe,25872,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/youcompleteme
+934,Solidity,https://github.com/argotorg/solidity,25780,framework,yes,2026-10-21,,,2026-10-21,,,,,,,,,,,,https://qmetrics.net/solidity
+935,NSQ,https://github.com/nsqio/nsq,25779,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/nsq
+936,Logrus,https://github.com/sirupsen/logrus,25777,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/logrus
+937,NativeScript,https://github.com/NativeScript/NativeScript,25714,framework,yes,2026-08-09,2026-08-09,2026-08-09,,,,,,,,,,,,,https://qmetrics.net/nativescript
+938,TOON,https://github.com/toon-format/toon,25711,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/toon
+939,oMLX,https://github.com/jundot/omlx,25680,service,yes,2026-11-25,2026-11-25,,,,,,,,,,,,,,https://qmetrics.net/omlx
+940,Modernizr,https://github.com/Modernizr/Modernizr,25677,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/modernizr
+941,Ghost Downloader,https://github.com/XiaoYouChR/Ghost-Downloader-3,25648,app,yes,2026-07-24,2026-08-19,2026-07-24,,,,,,,,,,,,custom,https://qmetrics.net/ghost-downloader
+942,asdf,https://github.com/asdf-vm/asdf,25639,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/asdf
+943,Fastfetch,https://github.com/fastfetch-cli/fastfetch,25637,app,no,,,,,,,,,,,,,,,custom; github; ko_fi,https://qmetrics.net/fastfetch
+944,Responsively App,https://github.com/responsively-org/responsively-app,25628,app,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/responsively-app-responsively-org
+945,libGDX,https://github.com/libgdx/libgdx,25613,framework,no,,,,,,,,,,,,,,,custom; patreon,https://qmetrics.net/libgdx
+946,Colly,https://github.com/gocolly/colly,25611,framework,no,,,,,,,,,,,,,,,,https://qmetrics.net/colly
+947,SDWebImage,https://github.com/SDWebImage/SDWebImage,25610,library,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/sdwebimage
+948,WaveFunctionCollapse,https://github.com/mxgmn/WaveFunctionCollapse,25608,library,no,,,,,,,,,,,,,,,github,https://qmetrics.net/wavefunctioncollapse
+949,vit-pytorch,https://github.com/lucidrains/vit-pytorch,25601,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/vit-pytorch
+950,Homebridge,https://github.com/homebridge/homebridge,25593,service,yes,2025-08-29,,2026-05-04,2025-08-29,,,,,,,,,,,github,https://qmetrics.net/homebridge
+951,Turso,https://github.com/tursodatabase/turso,25552,library,yes,2026-01-06,2026-01-06,2026-01-06,,,,2026-01-21,,,,,,yes,,,https://qmetrics.net/turso
+952,Iris,https://github.com/kataras/iris,25545,framework,no,,,,,,,,,,,,,,,github,https://qmetrics.net/iris
+953,SpiderFoot,https://github.com/smicallef/spiderfoot,25533,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/spiderfoot
+954,core-js,https://github.com/zloirock/core-js,25513,library,yes,2026-11-28,2026-11-28,,,,,,,,,,,,,custom; open_collective; patreon,https://qmetrics.net/core-js
+955,Firefly III,https://github.com/firefly-iii/firefly-iii,25482,service,no,,,,,,,,,,,,,,,github; ko_fi; liberapay; patreon,https://qmetrics.net/firefly-iii
+956,dev-sidecar,https://github.com/docmirror/dev-sidecar,25456,app,yes,2026-05-17,2026-10-03,,2026-05-17,,,,,,,,,,,,https://qmetrics.net/dev-sidecar
+957,LVGL,https://github.com/lvgl/lvgl,25384,library,yes,2026-04-24,2026-12-10,,2026-04-24,,,,,,,,,,,github,https://qmetrics.net/lvgl
+958,HandBrake,https://github.com/HandBrake/HandBrake,25365,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/handbrake
+959,Navidrome,https://github.com/navidrome/navidrome,25342,service,yes,2025-05-20,2025-05-20,,,,,,,,,,,,,github; ko_fi; liberapay; open_collective,https://qmetrics.net/navidrome
+960,PhotoSwipe,https://github.com/dimsemenov/PhotoSwipe,25322,library,no,,,,,,,,,,,,,,,open_collective,https://qmetrics.net/photoswipe
+961,Dub Links,https://github.com/dubinc/dub.link,25302,service,no,,,,,,,,,,,,,,Claude Code,,https://qmetrics.net/dub-links
+962,Vegeta,https://github.com/tsenart/vegeta,25265,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/vegeta
+963,TDengine,https://github.com/taosdata/TDengine,25228,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/tdengine
+964,Cookiecutter,https://github.com/cookiecutter/cookiecutter,25196,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/cookiecutter
+965,BongoCat,https://github.com/ayangweb/BongoCat,25192,app,yes,2026-08-28,2026-08-28,,,,,,,,,,,,,,https://qmetrics.net/bongocat
+966,Gin-Vue-Admin,https://github.com/flipped-aurora/gin-vue-admin,25177,framework,yes,2025-08-28,,2025-08-28,,2025-08-28,,2026-02-03,,,,,,,,custom; open_collective,https://qmetrics.net/gin-vue-admin
+967,Moli,https://github.com/lexmount/moli,25155,app,yes,2026-08-12,2026-08-12,,,,,,,,,,,,,,https://qmetrics.net/moli
+968,MCP Python SDK,https://github.com/modelcontextprotocol/python-sdk,25145,library,yes,2025-01-03,2026-04-13,2025-01-03,,,,,,,,,,,,,https://qmetrics.net/python-sdk
+969,Dolt,https://github.com/dolthub/dolt,25123,service,no,,,,,,,,,,,,,,,github,https://qmetrics.net/dolt
+970,nextai translator,https://github.com/nextai-translator/nextai-translator,25115,app,yes,2025-10-18,2025-10-18,,,,,,,,,,,,,,https://qmetrics.net/nextai-translator
+971,Tasmota,https://github.com/arendst/Tasmota,25084,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/tasmota
+972,Happy,https://github.com/slopus/happy,25072,app,yes,2026-05-18,2026-05-18,,,,,,,,,,,,Claude Code; Cursor,,https://qmetrics.net/happy
+973,Angular Material,https://github.com/angular/components,25055,library,yes,2025-07-09,,,,,2025-07-09,,,,,,,,,,https://qmetrics.net/angular-material
+974,Temporal,https://github.com/temporalio/temporal,25052,service,yes,2025-10-21,2025-10-21,2026-02-18,2026-02-18,2026-02-18,,,,,,,,,,,https://qmetrics.net/temporal
+975,Apache SkyWalking,https://github.com/apache/skywalking,25046,service,yes,2026-01-15,2026-11-20,2026-01-15,,,,,,,,,,,,,https://qmetrics.net/apache-skywalking
+976,Actix Web,https://github.com/actix/actix-web,25038,framework,yes,2026-12-12,2026-12-12,,,,,,,,,,,,,github,https://qmetrics.net/actix-web
+977,highlight.js,https://github.com/highlightjs/highlight.js,25037,library,yes,2026-08-12,2026-08-12,,,,,,,,,,,,,,https://qmetrics.net/highlight-js
+978,pipenv,https://github.com/pypa/pipenv,25016,app,yes,2026-12-15,2026-12-15,,,,,,,,,,,,,github,https://qmetrics.net/pipenv
+979,Dockge,https://github.com/louislam/dockge,25015,service,no,,,,,,,,,,,,,,,github; open_collective,https://qmetrics.net/dockge
+980,Delve,https://github.com/go-delve/delve,24989,app,yes,2026-01-30,2026-01-30,2026-01-30,,,,,,,,,,,,,https://qmetrics.net/delve
+981,age,https://github.com/FiloSottile/age,24955,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/age
+982,simdjson,https://github.com/simdjson/simdjson,24927,library,yes,2026-11-19,2026-11-19,,,,,,,,,,,,,,https://qmetrics.net/simdjson
+983,Gum,https://github.com/charmbracelet/gum,24872,app,no,,,,,,,,,,,,,,,,https://qmetrics.net/gum
+984,Anubis,https://github.com/TecharoHQ/anubis,24858,service,yes,2026-02-15,2026-02-15,2026-02-15,,,,,,,,,,,,github; liberapay; patreon,https://qmetrics.net/anubis
+985,Argo CD,https://github.com/argoproj/argo-cd,24813,service,yes,2026-04-14,2026-04-14,2026-04-14,,,,,,,,,,,,,https://qmetrics.net/argo-cd
+986,DataEase,https://github.com/dataease/dataease,24788,service,yes,2026-06-12,2026-09-22,2026-06-12,,,,2026-09-22,,,,,2026-06-12,,,,https://qmetrics.net/dataease
+987,OpenWork,https://github.com/different-ai/openwork,24770,app,yes,2026-01-14,2026-01-14,,,,,,,,,,,,Claude Code,,https://qmetrics.net/openwork
+988,CosyVoice,https://github.com/QwenAudio/CosyVoice,24743,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/cosyvoice
+989,zap,https://github.com/uber-go/zap,24708,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/zap
+990,Komi Store,https://github.com/komi-store/komi-store,24708,app,yes,2026-02-14,2026-05-02,2026-02-14,,,,,,,,,,,,github,https://qmetrics.net/komi-store
+991,Social Analyzer,https://github.com/qeeqbox/social-analyzer,24700,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/social-analyzer
+992,listmonk,https://github.com/knadh/listmonk,24691,service,no,,,,,,,,,,,,,,,,https://qmetrics.net/listmonk
+993,RxSwift,https://github.com/ReactiveX/RxSwift,24626,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/rxswift
+994,Super Productivity,https://github.com/super-productivity/super-productivity,24608,app,yes,2025-06-08,2025-09-03,2025-06-08,,,,,,,,,,yes,,github,https://qmetrics.net/super-productivity
+995,Spacemacs,https://github.com/syl20bnr/spacemacs,24564,app,yes,2025-12-03,,,2025-12-03,,,,,,,,,,,,https://qmetrics.net/spacemacs
+996,BRVAH,https://github.com/CymChad/BaseRecyclerViewAdapterHelper,24546,library,yes,2026-06-26,2026-06-26,2026-06-26,,,,,,,,,,,,,https://qmetrics.net/baserecyclerviewadapterhelper
+997,Dash,https://github.com/plotly/dash,24540,framework,yes,2026-04-09,2026-04-09,2026-04-09,2026-04-09,,,,,,,,,,,custom; github,https://qmetrics.net/dash
+998,p5.js,https://github.com/processing/p5.js,24530,library,yes,2025-11-10,2025-11-10,,,,,,,,,,,,,custom; github,https://qmetrics.net/p5-js
+999,winston,https://github.com/winstonjs/winston,24517,library,no,,,,,,,,,,,,,,,,https://qmetrics.net/winston
+1000,coreutils,https://github.com/uutils/coreutils,24507,app,yes,2026-08-07,2026-08-07,,,,,,,,,,,,,github,https://qmetrics.net/coreutils

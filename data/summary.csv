@@ -1,0 +1,13 @@
+file_family,repos_with_it_at_root,share_of_repos,repos_with_it_in_subfolders_only
+any AI-agent file,543,54.3%,
+AGENTS.md,448,44.8%,24
+Claude Code,314,31.4%,11
+GitHub Copilot,113,11.3%,0
+Cursor,38,3.8%,4
+Gemini CLI,43,4.3%,2
+OpenAI Codex,42,4.2%,0
+Windsurf,2,0.2%,0
+Cline,3,0.3%,0
+JetBrains Junie,0,0.0%,0
+Kiro,6,0.6%,0
+MCP config,36,3.6%,3
