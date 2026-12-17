@@ -7,6 +7,8 @@ every repository. Every date links to the commit that introduced the file.
 Snapshot: **16 December 2026**. Made by [qmetrics.net](https://qmetrics.net), a directory of open-source software and
 the paid products it replaces. Licence: [CC BY 4.0](LICENSE).
 
+![Repositories with each kind of agent file, by month](charts/agent_files_adoption.png)
+
 ## Findings
 
 - **More than half now have one.** 543 of the 1,000 projects (54%) carry at least one AI-agent instruction file at the
