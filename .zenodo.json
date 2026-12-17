@@ -1,0 +1,33 @@
+{
+  "title": "AI coding-agent files in open source, 2026: AGENTS.md, CLAUDE.md, Copilot and Cursor instructions in the 1,000 most-starred repositories",
+  "description": "Which of the 1,000 most-starred open-source projects ship instructions for AI coding agents (AGENTS.md, CLAUDE.md, Copilot instructions, Cursor rules and others), and when each project added them, from the git history of every repository. Snapshot 16 December 2026.",
+  "upload_type": "dataset",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "qmetrics.net"
+    }
+  ],
+  "keywords": [
+    "AGENTS.md",
+    "CLAUDE.md",
+    "AI coding agents",
+    "GitHub Copilot",
+    "open source",
+    "github",
+    "dataset"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/pavelfedorov1/open-source-ai-agent-files",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://qmetrics.net",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "AI coding-agent files in open source, 2026: AGENTS.md, CLAUDE.md, Copilot and Cursor instructions in the 1,000 most-starred repositories"
+authors:
+  - name: "qmetrics.net"
+license: CC-BY-4.0
+repository-code: "https://github.com/pavelfedorov1/open-source-ai-agent-files"
+url: "https://qmetrics.net"
+date-released: "2026-12-16"
+keywords:
+  - "AGENTS.md"
+  - "CLAUDE.md"
+  - "AI coding agents"
+  - "GitHub Copilot"
+  - "open source"
+  - "github"
+  - "dataset"
